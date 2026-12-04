@@ -7,7 +7,7 @@
     --acento: #2dd4bf; 
     --activo: #1b2a42; 
     --acento-fondo: #2dd4bf; 
-
+    --avatar-fondo: #16315a;
 }
 
 *{
@@ -103,6 +103,58 @@ body{
     color: var(--texto);
 }
 
-.menu{
-    display: inline-block;
+/*==== TOPBAR ====*/
+.principal{
+    flex-grow: 1; /*Ocupa todo el espacio disponible*/
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /*Asegura que ocupe toda la altura de la ventana*/
+}
+
+.topbar{
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 2.5rem; 
+    border-bottom: 1px solid var(--borde);
+}
+
+.topbar-izquierda{
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.btn-menu{
+    background: none; 
+    border: none; 
+    color: var(--texto);
+    font-size: 28px;
+    cursor: pointer;
+    display: none; /*Oculto por defecto, se mostrará en pantallas pequeñas*/
+    /*display: grid; 
+    place-items: center;*/
+}
+
+.topbar-usuario{
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.usuario-nombre{
+    font-size: 18px; 
+    font-weight: 600; 
+}
+
+.usuario-avatar{
+    width: 2.5rem;
+    height: 2.5rem;
+    display: grid;
+    place-items: center;
+    background-color: var(--avatar-fondo);
+    color: #60a5fa;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 18px;
 }
