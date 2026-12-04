@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Estudiantes</title>
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-        <link rel="stylesheet" href="css/estudiantes.css">
+        <link rel="stylesheet" href="css/estilosGlobales.css">
     </head>
  <body>
 
@@ -46,9 +46,20 @@
     <div class="principal">
         <header class="topbar">
             <!--Donde estoy, titulo, usuario-->
-            <h3>Estudiantes</h3>
-            <h3>Coordinación académica</h3>
+            <div class="topbar-izquierda">
+                <button class="btn-menu" type="button" aria-label="Abrir menú">
+                    <i class="bi bi-list"></i></button>
+                </button>
+                <span class="topbar-titulo">Estudiantes</span>
+            </div>
+
+            <div class="topbar-usuario">
+                <span class="usuario-nombre">Coordinanción académica</span>
+                <div class="usuario-avatar">CA</div>
+           </div>
         </header>
+
+
 
         <main class="contenido">
             <h1>Estudiantes</h1>
