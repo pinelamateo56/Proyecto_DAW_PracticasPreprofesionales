@@ -1,1 +1,220 @@
+:root{
+    --fondo: #0f172a; 
+    --superficie: #111c2e;
+    --borde: #243247;
+    --texto: #e5e7eb; 
+    --texto-suave: #94a3b8;
+    --acento: #2dd4bf; 
+    --activo: #1b2a42; 
+    --acento-fondo: #2dd4bf; 
+    --avatar-fondo: #16315a;
+
+    /* Variables de color para las tablas */
+    --campo: #0f1a2b;
+    --badge-curso-fondo: #16315a;
+    --badge-curso-texto: #60a5fa;
+    --badge-completada-fondo: #123b2e;
+    --badge-completada-texto: #4ade80;
+    --badge-sin-fondo: #243247;
+    --badge-sin-texto: #cbd5e1;
+}   
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Cuerpo*/
+/*
+.principal{
+    flex:1; 
+    min-height: 100vh;
+    min-width: 0; /*Evita que el contenido se desborde horizontalmente*/
+
+.contenido{
+    padding: 2rem; 
+}
+
+.contenido h1{
+    font-size: 30px; 
+    margin-bottom: 0.5rem;
+}
+
+.subtitulo{
+    font-size: 18px; 
+    color: var(--texto-suave);
+    margin-bottom: 2rem;
+}
+
+/*==== TOLBAR ====*/
+.tollbar{
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+}
+.buscador{
+    flex: 1; /*Ocupa todo el espacio disponible*/
+    max-width: 450px;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0rem 1rem;
+    background: var(--campo);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    color: var(--texto-suave);
+}
+
+.buscador:focus-within{
+    border-color: var(--acento);
+    color: var(--texto);
+}
+
+.buscador input{
+    flex: 1; /*Ocupa todo el espacio disponible*/
+    padding: 0.8rem 0;
+    background: none;
+    border: none;
+    outline: none;
+    color: var(--texto);
+    font-size: 16px;
+}
+
+.filtro{
+    padding:0.8rem 1rem;
+    background: var(--campo);
+    color: var(--texto-suave);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.filtro:focus{
+    border-color: var(--acento);
+    color: var(--texto);
+}
+
+.tarjeta-tabla{
+    background: var(--superficie);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    overflow-x: auto; /*Permite desplazamiento horizontal si el contenido es demasiado ancho*/
+    margin: 1rem 0rem; 
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse; /*une los bordes de las celdas*/
+}
+
+th{
+    text-align: left;
+    font-size: 16px;
+    font-weight: 600px;
+    color: var(--texto-suave);
+    padding: 0.75rem 0.75rem;
+    border-bottom: 1px solid var(--borde);
+}
+
+td{
+    font-size: 16px; 
+    padding: 1.25rem 1.25rem;
+    border-bottom: 1px solid var(--borde);
+}
+
+tbody tr:last-child td{
+    border-bottom: none;
+}
+
+td.nombre{
+    font-weight: 700;
+}
+
+/*badges de estado*/
+.badge{
+    display: inline-block;
+    padding: 0.25rem 0.8rem;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.badge.en-curso{
+    background-color: var(--badge-curso-fondo);
+    color: var(--badge-curso-texto);
+}
+
+.badge.completada{
+    background-color: var(--badge-completada-fondo);
+    color: var(--badge-completada-texto);
+}
+
+.badge.sin-asignar{
+    background-color: var(--badge-sin-fondo);
+    color: var(--badge-sin-texto);
+}
+
+.acciones{
+    text-align: center;
+    white-space: nowrap;
+}
+
+.acciones button{
+    background: none;
+    border: none;
+    color: var(--texto-suave);
+    font-size: 20px;
+    margin-left: 0.75rem;
+    cursor: pointer;
+}
+
+.acciones button:hover{
+    color: var(--acento);
+}
+
+/*==== PIE DE TABLA*/
+.pie-tabla{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1.5rem;
+}
+
+.contador{
+    font-size: 16px;
+    color: var(--texto-suave);
+}
+
+.paginacion{
+    display: flex;
+    gap: 0.75rem;
+}
+
+.btn-paginacion{
+    padding: 0.75rem 1rem;
+    background: var(--superficie);
+    color: var(--texto-suave);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer; 
+}
+
+.btn-paginacion:hover{
+    color: var(--texto);
+}
+
+.bi-chevron-left{
+   margin-right: 0.5rem;
+}
+
+.bi-chevron-right{
+    margin-left: 0.5rem;
+}
+
+
+
 
