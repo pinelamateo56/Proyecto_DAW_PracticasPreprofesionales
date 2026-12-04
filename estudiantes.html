@@ -30,7 +30,7 @@
             <a href="#" class="menu-item"><i class="bi bi-file-earmark-text"></i>Convenios</a>
             <a href="#" class="menu-item"><i class="bi bi-building"></i>Entidades receptoras</a>
             <a href="#" class="menu-item"><i class="bi bi-person-check"></i>Tutores empresariales</a>
-            <a href="#" class="menu-item"><i class="bi bi-mortarboard"></i>Carreras</a>
+            <a href="carreras.html" class="menu-item"><i class="bi bi-mortarboard"></i>Carreras</a>
             <a href="#" class="menu-item"><i class="bi bi-paperclip"></i>Documentos</a>
 
 
@@ -61,8 +61,15 @@
         </header>
 
         <main class="contenido">
-            <h1>Estudiantes</h1>
-            <p class="subtitilo">Información académica y asignación a entidad receptora y tutor</p>
+
+            <div class="registros">
+                <div class="titulo-subtitulo">
+                    <h1>Estudiantes</h1>
+                    <p class="subtitilo">Información académica y asignación a entidad receptora y tutor</p>
+                </div>
+                <a href="estudiante_registro.html"><button type="button" class="btn-registrar"><i class="bi bi-plus"></i>Registrar estudiante</button></a>
+            </div>
+
 
             <div class="tollbar">
                 <!--Buscador y todos los estados-->
@@ -73,9 +80,9 @@
                
                 <select class="filtro" name="estado" id="estado">
                         <option value="">Todos los estados</option>
-                        <option value="pendiente">En curso</option>
-                        <option value="aprobado">Completada</option>
-                        <option value="rechazado">Sin asignar</option>
+                        <option value="en-curso">En curso</option>
+                        <option value="completado">Completada</option>
+                        <option value="sin-asignar">Sin asignar</option>
                 </select>
             </div>
 
@@ -126,7 +133,20 @@
                             <td>Medicina</td>
                             <td>Hospital Central</td>
                             <td>Ana Martínez</td>
-                            <td><span class="badge sin-asignar">Completado</span></td>
+                            <td><span class="badge sin-asignar">Sin asignar</span></td>
+                            <td class="acciones">
+                                <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                            </td>
+                        </tr>
+
+                        <!--ESTUDIANTE 4-->
+                        <tr>
+                            <td class="nombre">Rias Gremory</td>
+                            <td>Telecomunicaciones</td>
+                            <td>Claro</td>
+                            <td>Jesus Ortiz</td>
+                            <td><span class="badge sin-asignar">Sin asignar</span></td>
                             <td class="acciones">
                                 <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
                                 <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>

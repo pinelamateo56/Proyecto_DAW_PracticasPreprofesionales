@@ -17,6 +17,12 @@
     --badge-completada-texto: #4ade80;
     --badge-sin-fondo: #243247;
     --badge-sin-texto: #cbd5e1;
+    --hover-celdas: #12171E; 
+
+    --fondo-inactivo: #262E39; 
+    --text-inactivo: #B4BDC8; 
+    --fondo-activo: #17301F; 
+    --texto-activo: #86D9A1; 
 }   
 
 *{
@@ -36,13 +42,59 @@
     padding: 2rem; 
 }
 
-.contenido h1{
+.volver-listado{
+    text-decoration: none;
+    color: var(--texto-suave);
+    font-size: 14px;
+}
+
+.volver-listado:hover{
+    color: var(--acento);
+}
+
+.registros{
+    display: flex; 
+    justify-content: space-between;
+    align-items:start;
+    margin-top: 1rem;
+}
+
+.registros a{
+    text-decoration: none;
+}
+
+.btn-registrar{
+    padding: 0.4rem 1rem;
+    background-color: #7FB0EE;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    color: var(--hover-celdas);
+    margin-top: 0.25rem;
+    border: var(--borde);
+}
+
+.btn-registrar i{
+    font-size: 25px;
+    margin-right: 0.25rem;
+}
+
+.btn-registrar:hover{
+    background-color: #9CC4F5;
+
+}
+
+.registros h1{
     font-size: 30px; 
     margin-bottom: 0.5rem;
 }
 
 .subtitulo{
-    font-size: 18px; 
+    font-size: 16px; 
     color: var(--texto-suave);
     margin-bottom: 2rem;
 }
@@ -125,6 +177,11 @@ td{
 }
 
 tbody tr:last-child td{
+    border-bottom: none;
+}
+
+tbody tr:hover{
+    background: var(--hover-celdas);
     border-bottom: none;
 }
 
@@ -216,5 +273,142 @@ td.nombre{
 }
 
 
+.badge.activo{
+    background-color: var(--fondo-activo);
+    color: var(--texto-activo);
+}
+
+.badge.inactivo{
+    background-color: var(--fondo-inactivo);
+    color: var(--text-inactivo);
+}
+
+/* FORMULARIO DE CARRERA*/
+
+.contenedor-formulario{
+    max-width: 75%; 
+}
+
+.obligatorio{
+    font-size: 14px;
+    color: var(--texto-suave);
+    margin-bottom: 1.25rem;
+}
+
+.contenedor-formulario h4{
+    margin-bottom: 1rem; 
+    color: var(--texto);
+}
+
+.campo{
+    margin-bottom: 1.25rem;
+}
+
+.fila{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /*3 colummnas*/
+    gap: 1rem;
+    margin-top: 0.75rem;
+}
+
+.contenedor-formulario label{
+    display: block; /*La etiqueta ocupa su propia linea*/
+    margin-bottom: 0.5rem;
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--texto-suave);
+}
+
+.contenedor-formulario input{
+    width: 100%;
+    padding: 0.8rem 0;
+    background: var(--campo) ;
+    color: var(--texto);
+    font-size: 16px;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+
+}
+
+.filtro-carrera{
+    padding:0.8rem 1rem;
+    background: var(--campo);
+    color: var(--texto-suave);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 32%;
+}
+
+.filtro-carrera{
+    border-color: var(--acento);
+    color: var(--texto);
+}
 
 
+.formulario{
+    margin-bottom: 1rem;
+}
+
+.formulario h3{
+    margin-top: 0.75rem;
+}
+
+.campo input:focus{
+    border-color: var(--acento);
+    color: var(--texto);
+}
+
+.botones{
+    display: flex; 
+    gap: 1rem; 
+}
+
+.btn{
+    padding: 0.7rem 1.25rem; 
+    background-color: #7FB0EE;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 400;
+    border-radius: 8px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    color: var(--hover-celdas);
+    margin-top: 0.25rem;
+    border: var(--borde);
+}
+
+.btn.btn-guardar:hover{
+    background-color: #9CC4F5;
+}
+
+.btn.btn-cancelar{
+    background: var(--superficie);
+    color: var(--texto-suave);
+    border: 1px solid var(--borde);
+}
+
+.btn.btn-cancelar:hover{
+    color: var(--texto);
+    background-color: var(--badge-sin-fondo);
+}
+
+
+/*FORMULARIO ESTUDIANTE*/
+.asignar-curso{
+    padding:0.8rem 1rem;
+    background: var(--campo);
+    color: var(--texto-suave);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.asignar-curso{
+    border-color: var(--acento);
+    color: var(--texto);
+}
