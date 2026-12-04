@@ -76,19 +76,22 @@
                 <p class="obligatorio">* campo obligatorio</p>
                 <h4>Datos de la carrera</h4>
 
-                <form action="" class="formulario">
+                <form action="" class="formulario" id="formCarrera" novalidate>
                     <div class="fila">
                         <div class="campo">
                             <label for="nombre">Nombre *</label>
                             <input type="text" name="nombre" id="nombre">
+                            <span class="error" id="error-nombre"></span>
                         </div>
                         <div class="campo">
                             <label for="facultad">Facultad *</label>
                             <input type="text" name="facultad" id="facultad">
+                            <span class="error" id="error-facultad"></span>
                         </div>
                         <div class="campo">
                             <label for="horas">Horas de práctica requeridas *</label>
-                            <input type="number" name="horas" id="horas">
+                            <input type="text" name="horas" id="horas" inputmode="numeric">
+                            <span class="error" id="error-horas"></span>
                         </div>
                     </div>
 
@@ -100,17 +103,23 @@
                                 <option value="activo">Activo</option>
                                 <option value="inactivo">Inactivo</option>
                             </select>
+                            <span class="error" id="error-estado"></span>
                         </div>
                     </div>
                 </form>
 
                 <div class="botones">
-                    <button type="button" class="btn btn-guardar">Guardar</button>
+                    <button type="submit" class="btn btn-guardar" form="formCarrera">Guardar</button>
                     <button type="button" class="btn btn-cancelar">Cancelar</button>
                 </div>
 
+                <div class="mensaje-exito" id="mensaje-exito">
+                    <!--Mensaje que se mostrara cuando todo ok-->
+                </div>
             </div>
         </main>
     </div>
  </body>  
+ <script src="js/validaciones-comunes.js"></script>
+ <script src="js/validaciones-carreras.js"></script>
  </html>
