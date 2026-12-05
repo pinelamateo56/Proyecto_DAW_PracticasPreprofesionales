@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar tutor empresarial</title>
+    <!-- Librería externa de iconos Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Estilos generales, del módulo de prácticas y específicos de tutores empresariales -->
+    <link rel="stylesheet" href="css/estilosGlobales.css">
+    <link rel="stylesheet" href="css/estilosPracticas.css">
+    <link rel="stylesheet" href="css/estilosTutoresEmpresariales.css">
+</head>
+<body>
+    <!-- Barra lateral fija de navegación del sistema -->
+    <aside class="sidebar">
+        <!-- Identidad visual del módulo -->
+        <div class="marca">
+            <div class="marca-icono"><i class="bi bi-mortarboard"></i></div>
+            <div class="marca-texto">
+                <strong>Prácticas</strong>
+                <span>Gestión institucional</span>
+            </div>
+        </div>
+
+        <!-- Menú de navegación -->
+        <nav class="menu">
+            <p class="menu-titulo">General</p>
+            <a href="index.html" class="menu-item"><i class="bi bi-grid"></i>Panel general</a>
+
+            <p class="menu-titulo">Convenios</p>
+            <a href="#" class="menu-item"><i class="bi bi-file-earmark-text"></i>Convenios</a>
+            <a href="#" class="menu-item"><i class="bi bi-building"></i>Entidades receptoras</a>
+            <a href="TutoresEmpresariales.html" class="menu-item active"><i class="bi bi-person-check"></i>Tutores empresariales</a>
+            <a href="carreras.html" class="menu-item"><i class="bi bi-mortarboard"></i>Carreras</a>
+            <a href="documentos.html" class="menu-item"><i class="bi bi-paperclip"></i>Documentos</a>
+
+            <p class="menu-titulo">Estudiantes</p>
+            <a href="estudiantes.html" class="menu-item"><i class="bi bi-people"></i>Estudiantes</a>
+            <a href="#" class="menu-item"><i class="bi bi-clock"></i>Seguimiento de horas</a>
+
+            <p class="menu-titulo">Institucional</p>
+            <a href="#" class="menu-item"><i class="bi bi-bar-chart"></i>Reportes y validación</a>
+        </nav>
+    </aside>
+
+    <!-- Contenedor principal al lado derecho de la barra lateral -->
+    <div class="principal">
+        <!-- Barra superior con botón de menú, ruta de navegación y datos del usuario -->
+        <header class="topbar">
+            <div class="topbar-izquierda">
+                <button class="btn-menu" type="button" aria-label="Abrir menú">
+                    <i class="bi bi-list"></i>
+                </button>
+                <span class="topbar-titulo">Tutores empresariales / Registro</span>
+            </div>
+
+            <div class="topbar-usuario">
+                <span class="usuario-nombre">Coordinación académica</span>
+                <div class="usuario-avatar">CA</div>
+            </div>
+        </header>
+
+        <!-- Contenido principal de la página de registro -->
+        <main class="contenido">
+            <!-- Enlace rápido para regresar al listado de tutores -->
+            <a href="TutoresEmpresariales.html" class="volver-enlace">
+                <i class="bi bi-chevron-left"></i> Volver al listado
+            </a>
+
+            <!-- Encabezado de la vista, instrucción y leyenda de campo obligatorio -->
+            <div class="encabezado-form">
+                <h1>Registrar tutor</h1>
+                <p class="subtitulo">Completa los datos del nuevo registro.</p>
+                <p class="nota-obligatorio"><span>*</span> Campo obligatorio</p>
+            </div>
+
+            <!-- Formulario de registro; novalidate delega la validación a JavaScript -->
+            <form id="formTutorEmpresarial" class="formulario-tutor" novalidate>
+                <h2 class="seccion-form">Datos del tutor</h2>
+
+                <!-- Primera fila en cuadrícula de 3 columnas: nombre, entidad y cargo -->
+                <div class="fila-campos fila-tres">
+                    <div class="campo">
+                        <label for="nombreTutor">Nombre completo <span>*</span></label>
+                        <input type="text" id="nombreTutor" name="nombreTutor" placeholder="">
+                        <!-- Espacio reservado para mostrar el mensaje de error de este campo -->
+                        <small class="error-campo" id="errorNombreTutor"></small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="entidadReceptora">Entidad receptora <span>*</span></label>
+                        <select id="entidadReceptora" name="entidadReceptora">
+                            <option value="">Seleccione...</option>
+                            <option value="Servicios Andinos S.A.">Servicios Andinos S.A.</option>
+                            <option value="AgroSur S.A.">AgroSur S.A.</option>
+                            <option value="Tecnología del Pacífico Cía. Ltda.">Tecnología del Pacífico Cía. Ltda.</option>
+                        </select>
+                        <small class="error-campo" id="errorEntidadReceptora"></small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="cargoTutor">Cargo <span>*</span></label>
+                        <input type="text" id="cargoTutor" name="cargoTutor" placeholder="">
+                        <small class="error-campo" id="errorCargoTutor"></small>
+                    </div>
+                </div>
+
+                <!-- Segunda fila en cuadrícula de 2 columnas: correo electrónico y estado -->
+                <div class="fila-campos fila-dos">
+                    <div class="campo">
+                        <label for="correoTutor">Correo electrónico <span>*</span></label>
+                        <input type="email" id="correoTutor" name="correoTutor" placeholder="">
+                        <small class="error-campo" id="errorCorreoTutor"></small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="estadoTutor">Estado <span>*</span></label>
+                        <select id="estadoTutor" name="estadoTutor">
+                            <option value="">Seleccione...</option>
+                            <option value="activo">Activo</option>
+                            <option value="inactivo">Inactivo</option>
+                        </select>
+                        <small class="error-campo" id="errorEstadoTutor"></small>
+                    </div>
+                </div>
+
+                <!-- Botones de acción: Guardar envía el formulario y Cancelar vuelve al listado -->
+                <div class="acciones-form">
+                    <button type="submit" class="btn-primario">Guardar</button>
+                    <a href="TutoresEmpresariales.html" class="btn-cancelar">Cancelar</a>
+                </div>
+
+                <!-- Contenedor donde JavaScript muestra alertas de error o confirmación de guardado -->
+                <div id="mensaje" class="mensaje" role="status" aria-live="polite"></div>
+            </form>
+        </main>
+    </div>
+
+    <!-- Archivo JavaScript que valida los campos y guarda el nuevo tutor -->
+    <script src="js/validaciones-TutoresEmpresariales.js"></script>
+</body>
+</html>
