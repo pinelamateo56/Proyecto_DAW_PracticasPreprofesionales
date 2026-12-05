@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutores empresariales</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/estilosGlobales.css">
+    <link rel="stylesheet" href="css/estilosPracticas.css">
+    <link rel="stylesheet" href="css/estilosTutoresEmpresariales.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="marca">
+            <div class="marca-icono"><i class="bi bi-mortarboard"></i></div>
+            <div class="marca-texto">
+                <strong>Prácticas</strong>
+                <span>Gestión institucional</span>
+            </div>
+        </div>
+
+        <nav class="menu">
+            <p class="menu-titulo">General</p>
+            <a href="index.html" class="menu-item"><i class="bi bi-grid"></i>Panel general</a>
+
+            <p class="menu-titulo">Convenios</p>
+            <a href="#" class="menu-item"><i class="bi bi-file-earmark-text"></i>Convenios</a>
+            <a href="#" class="menu-item"><i class="bi bi-building"></i>Entidades receptoras</a>
+            <a href="TutoresEmpresariales.html" class="menu-item active"><i class="bi bi-person-check"></i>Tutores empresariales</a>
+            <a href="carreras.html" class="menu-item"><i class="bi bi-mortarboard"></i>Carreras</a>
+            <a href="documentos.html" class="menu-item"><i class="bi bi-paperclip"></i>Documentos</a>
+
+            <p class="menu-titulo">Estudiantes</p>
+            <a href="estudiantes.html" class="menu-item"><i class="bi bi-people"></i>Estudiantes</a>
+            <a href="#" class="menu-item"><i class="bi bi-clock"></i>Seguimiento de horas</a>
+
+            <p class="menu-titulo">Institucional</p>
+            <a href="#" class="menu-item"><i class="bi bi-bar-chart"></i>Reportes y validación</a>
+        </nav>
+    </aside>
+
+    <div class="principal">
+        <header class="topbar">
+            <div class="topbar-izquierda">
+                <button class="btn-menu" type="button" aria-label="Abrir menú">
+                    <i class="bi bi-list"></i>
+                </button>
+                <span class="topbar-titulo">Tutores empresariales</span>
+            </div>
+
+            <div class="topbar-usuario">
+                <span class="usuario-nombre">Coordinación académica</span>
+                <div class="usuario-avatar">CA</div>
+            </div>
+        </header>
+
+        <main class="contenido">
+            <div class="registros">
+                <div class="titulo-subtitulo">
+                    <h1>Tutores empresariales</h1>
+                    <p class="subtitulo">Responsables de supervisar a los estudiantes dentro de cada entidad.</p>
+                </div>
+                <a href="RegistroTutoresEmpresariales.html">
+                    <button type="button" class="btn-registrar"><i class="bi bi-plus"></i>Registrar tutor</button>
+                </a>
+            </div>
+
+            <div class="tollbar">
+                <div class="buscador">
+                    <i class="bi bi-search"></i>
+                    <input type="text" id="buscarTutor" placeholder="Buscar en tutores empresariales">
+                </div>
+
+                <select class="filtro" name="estado" id="filtroEstado">
+                    <option value="">Todos los estados</option>
+                    <option value="activo">Activo</option>
+                    <option value="inactivo">Inactivo</option>
+                </select>
+            </div>
+
+            <div class="tarjeta-tabla">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tutor</th>
+                            <th>Entidad</th>
+                            <th>Cargo</th>
+                            <th>Correo</th>
+                            <th>Estado</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaTutoresBody">
+                        <tr>
+                            <td class="nombre">Marco Villón</td>
+                            <td>Servicios Andinos S.A.</td>
+                            <td>Jefe de TI</td>
+                            <td>mvillon@andinos.example</td>
+                            <td><span class="badge activo">Activo</span></td>
+                            <td class="acciones">
+                                <button type="button" class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button type="button" class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                                <button type="button" class="btn-accion" title="Eliminar"><i class="bi bi-trash"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="nombre">Rosa Pita</td>
+                            <td>AgroSur S.A.</td>
+                            <td>Contadora general</td>
+                            <td>rpita@agrosur.example</td>
+                            <td><span class="badge activo">Activo</span></td>
+                            <td class="acciones">
+                                <button type="button" class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button type="button" class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                                <button type="button" class="btn-accion" title="Eliminar"><i class="bi bi-trash"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="nombre">Iván Zambrano</td>
+                            <td>Municipio de Naranjito</td>
+                            <td>Director de sistemas</td>
+                            <td>izambrano@naranjito.example</td>
+                            <td><span class="badge activo">Activo</span></td>
+                            <td class="acciones">
+                                <button type="button" class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button type="button" class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                                <button type="button" class="btn-accion" title="Eliminar"><i class="bi bi-trash"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="nombre">Dra. Ana Lara</td>
+                            <td>Clínica Santa Elena</td>
+                            <td>Administradora</td>
+                            <td>alara@clinica.example</td>
+                            <td><span class="badge inactivo">Inactivo</span></td>
+                            <td class="acciones">
+                                <button type="button" class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button type="button" class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                                <button type="button" class="btn-accion" title="Eliminar"><i class="bi bi-trash"></i></button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="pie-tabla">
+                <span class="contador">Mostrando 4 de 4 registros</span>
+                <div class="paginacion">
+                    <button type="button" class="btn-paginacion"><i class="bi bi-chevron-left"></i>Anterior</button>
+                    <button type="button" class="btn-paginacion">Siguiente<i class="bi bi-chevron-right"></i></button>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

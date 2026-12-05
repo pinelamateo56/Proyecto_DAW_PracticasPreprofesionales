@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutores empresariales / Registro</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/estilosGlobales.css">
+    <link rel="stylesheet" href="css/estilosPracticas.css">
+    <link rel="stylesheet" href="css/estilosTutoresEmpresariales.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="marca">
+            <div class="marca-icono"><i class="bi bi-mortarboard"></i></div>
+            <div class="marca-texto">
+                <strong>Prácticas</strong>
+                <span>Gestión institucional</span>
+            </div>
+        </div>
+
+        <nav class="menu">
+            <p class="menu-titulo">General</p>
+            <a href="index.html" class="menu-item"><i class="bi bi-grid"></i>Panel general</a>
+
+            <p class="menu-titulo">Convenios</p>
+            <a href="#" class="menu-item"><i class="bi bi-file-earmark-text"></i>Convenios</a>
+            <a href="#" class="menu-item"><i class="bi bi-building"></i>Entidades receptoras</a>
+            <a href="TutoresEmpresariales.html" class="menu-item active"><i class="bi bi-person-check"></i>Tutores empresariales</a>
+            <a href="carreras.html" class="menu-item"><i class="bi bi-mortarboard"></i>Carreras</a>
+            <a href="documentos.html" class="menu-item"><i class="bi bi-paperclip"></i>Documentos</a>
+
+            <p class="menu-titulo">Estudiantes</p>
+            <a href="estudiantes.html" class="menu-item"><i class="bi bi-people"></i>Estudiantes</a>
+            <a href="#" class="menu-item"><i class="bi bi-clock"></i>Seguimiento de horas</a>
+
+            <p class="menu-titulo">Institucional</p>
+            <a href="#" class="menu-item"><i class="bi bi-bar-chart"></i>Reportes y validación</a>
+        </nav>
+    </aside>
+
+    <div class="principal">
+        <header class="topbar">
+            <div class="topbar-izquierda">
+                <button class="btn-menu" type="button" aria-label="Abrir menú">
+                    <i class="bi bi-list"></i>
+                </button>
+                <span class="topbar-titulo">Tutores empresariales / Registro</span>
+            </div>
+
+            <div class="topbar-usuario">
+                <span class="usuario-nombre">Coordinación académica</span>
+                <div class="usuario-avatar">CA</div>
+            </div>
+        </header>
+
+        <main class="contenido">
+            <a href="TutoresEmpresariales.html" class="volver-listado">
+                <i class="bi bi-chevron-left"></i>Volver al listado
+            </a>
+
+            <div class="registros">
+                <div class="titulo-subtitulo">
+                    <h1>Registrar tutor empresarial</h1>
+                    <p class="subtitulo">Completa los datos del nuevo registro.</p>
+                </div>
+            </div>
+
+            <div class="contenedor-formulario">
+                <p class="obligatorio">* Campo obligatorio</p>
+
+                <form id="formTutorEmpresarial" class="formulario" novalidate>
+                    <h4>Datos del tutor empresarial</h4>
+
+                    <div class="fila">
+                        <div class="campo">
+                            <label for="nombreTutor">Nombre *</label>
+                            <input type="text" id="nombreTutor" name="nombreTutor" placeholder="Ej. Marco Villón">
+                            <span class="error" id="errorNombreTutor"></span>
+                        </div>
+
+                        <div class="campo">
+                            <label for="entidadReceptora">Entidad receptora *</label>
+                            <input type="text" id="entidadReceptora" name="entidadReceptora" placeholder="Ej. Servicios Andinos S.A.">
+                            <span class="error" id="errorEntidadReceptora"></span>
+                        </div>
+
+                        <div class="campo">
+                            <label for="cargoTutor">Cargo *</label>
+                            <input type="text" id="cargoTutor" name="cargoTutor" placeholder="Ej. Jefe de TI">
+                            <span class="error" id="errorCargoTutor"></span>
+                        </div>
+                    </div>
+
+                    <div class="fila">
+                        <div class="campo">
+                            <label for="correoTutor">Correo *</label>
+                            <input type="email" id="correoTutor" name="correoTutor" placeholder="Ej. mvillon@andinos.example">
+                            <span class="error" id="errorCorreoTutor"></span>
+                        </div>
+
+                        <div class="campo">
+                            <label for="estadoTutor">Estado *</label>
+                            <select id="estadoTutor" name="estadoTutor" class="filtro">
+                                <option value="">Seleccione...</option>
+                                <option value="activo">Activo</option>
+                                <option value="inactivo">Inactivo</option>
+                            </select>
+                            <span class="error" id="errorEstadoTutor"></span>
+                        </div>
+                    </div>
+
+                    <div class="botones">
+                        <button type="submit" class="btn btn-guardar">Guardar</button>
+                        <a href="TutoresEmpresariales.html" class="btn btn-cancelar">Cancelar</a>
+                    </div>
+
+                    <div class="mensaje-exito" id="mensajeExito" role="status" aria-live="polite">
+                        Tutor empresarial guardado correctamente.
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/validaciones-comunes.js"></script>
+    <script src="js/validaciones-TutoresEmpresariales.js"></script>
+</body>
+</html>

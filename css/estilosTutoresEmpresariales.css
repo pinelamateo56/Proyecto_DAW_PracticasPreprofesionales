@@ -1,0 +1,67 @@
+/* Resaltar la sección activa dentro del menú lateral */
+.menu-item.active {
+    background-color: var(--activo);
+    color: var(--texto);
+    font-weight: 600;
+}
+
+.menu-item.active i {
+    color: var(--acento);
+}
+
+/* Ajustes puntuales de la tabla de tutores empresariales */
+.tarjeta-tabla th:nth-child(4),
+.tarjeta-tabla td:nth-child(4) {
+    white-space: nowrap;
+}
+
+.tarjeta-tabla td.acciones {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.tarjeta-tabla .btn-accion {
+    background: none;
+    border: none;
+    color: var(--texto-suave);
+    font-size: 1.1rem;
+    padding: 0.25rem;
+    cursor: pointer;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.tarjeta-tabla .btn-accion:hover {
+    color: var(--acento);
+    transform: translateY(-1px);
+}
+
+/* Adaptación en pantallas pequeñas */
+@media (max-width: 768px) {
+    .btn-menu {
+        display: grid;
+        place-items: center;
+    }
+
+    .topbar {
+        padding: 1rem 1.25rem;
+    }
+
+    .registros {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .tollbar {
+        flex-direction: column;
+    }
+
+    .buscador {
+        max-width: 100%;
+    }
+
+    .pie-tabla {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+}
