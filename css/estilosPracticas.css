@@ -315,6 +315,7 @@ td.nombre{
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /*3 colummnas*/
     gap: 0.5rem;
     margin-top: 1rem;
+    height: auto;
 }
 
 .contenedor-formulario label{
