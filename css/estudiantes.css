@@ -448,3 +448,10 @@ select.invalido {
 .mensaje-exito.visible {
   display: block;
 }
+.contenedor-formulario input {
+    padding: 0.8rem 1rem;
+}
+
+.contenedor-formulario input[type="date"] {
+    color-scheme: dark;
+}
