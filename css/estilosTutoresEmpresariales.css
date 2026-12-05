@@ -9,6 +9,10 @@
     color: #94a3b8;
 }
 
+.formulario-tutor{
+    max-width: 75%;
+}
+
 /* Ilumina el enlace al pasar el cursor encima */
 .volver-enlace:hover {
     color: #f8fafc;
@@ -90,7 +94,7 @@
 /* Apariencia oscura común para inputs de texto/correo y listas desplegables (select) */
 .campo input,
 .campo select {
-    padding: 9px 12px;
+    padding: 0.75rem 0.75rem;
     border-radius: 6px;
     border: 1px solid #2b3a55;
     background-color: #0b1628;

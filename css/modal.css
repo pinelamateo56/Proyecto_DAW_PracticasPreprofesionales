@@ -1,0 +1,152 @@
+/* ==========================================================
+   modal.css
+   Estilos propios de convenios.html y entidades.html:
+   el formulario emergente (modal) y un badge extra.
+   Usa las variables de estilosGlobales.css / estilosPracticas.css.
+   ========================================================== */
+
+/* ===== Fondo oscuro detrás del modal ===== */
+.modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: rgba(5, 11, 22, 0.8);
+    z-index: 10;
+}
+
+.modal-backdrop.show {
+    display: flex;
+}
+
+/* ===== Caja del modal ===== */
+.modal {
+    width: min(520px, 100%);
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 1.5rem;
+    background: var(--superficie);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.modal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.25rem;
+}
+
+.modal h2 {
+    font-size: 20px;
+}
+
+.close {
+    background: none;
+    border: none;
+    color: var(--texto-suave);
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: var(--texto);
+}
+
+/* ===== Campos del modal ===== */
+.modal label {
+    display: block;
+    margin: 0.75rem 0;
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--texto-suave);
+}
+
+.modal label input,
+.modal label select {
+    display: block;
+    width: 100%;
+    margin-top: 0.5rem;
+    padding: 0.8rem 1rem;
+    background: var(--campo);
+    color: var(--texto);
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: normal;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    outline: none;
+}
+
+.modal label input:focus,
+.modal label select:focus {
+    border-color: var(--acento);
+}
+
+.modal input::placeholder {
+    color: var(--texto-suave);
+}
+
+.modal input[type="date"] {
+    color-scheme: dark;
+}
+
+.two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+}
+
+/* ===== Botones del modal ===== */
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.primary {
+    padding: 0.7rem 1.25rem;
+    background-color: #7FB0EE;
+    color: var(--hover-celdas);
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.primary:hover {
+    background-color: #9CC4F5;
+}
+
+.secondary {
+    padding: 0.7rem 1.25rem;
+    background: var(--superficie);
+    color: var(--texto-suave);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.secondary:hover {
+    color: var(--texto);
+    background-color: var(--badge-sin-fondo);
+}
+
+/* ===== Extras para las tablas de convenios y entidades ===== */
+.badge.vencido {
+    background-color: #48252c;
+    color: #ff9aa5;
+}
+
+.vacio {
+    padding: 1.75rem;
+    text-align: center;
+    color: var(--texto-suave);
+}
