@@ -1,4 +1,5 @@
 
+/*CODIGO JS PARA HACER FILTROS EN LAS TABLAS */
 const buscador = document.getElementById('search');
 const filtroEstado = document.getElementById('status');
 const filas = document.querySelectorAll('tbody tr');
