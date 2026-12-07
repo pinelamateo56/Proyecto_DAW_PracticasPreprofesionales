@@ -7,7 +7,6 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="css/estilosGlobales.css">
     <link rel="stylesheet" href="css/estilosPracticas.css">
-    <link rel="stylesheet" href="css/modal.css">
 </head>
 <body>
 
@@ -64,7 +63,7 @@
                     <h1>Convenios institucionales</h1>
                     <p class="subtitulo">Gestión y seguimiento de los convenios con entidades receptoras.</p>
                 </div>
-                <button type="button" class="btn-registrar" onclick="openModal()"><i class="bi bi-plus"></i>Registrar convenio</button>
+                <a href="convenios.registro.html"><button type="button" class="btn-registrar"><i class="bi bi-plus"></i>Registrar convenio</button></a>
             </div>
 
             <div class="tollbar">
@@ -83,25 +82,90 @@
             </div>
 
             <div class="tarjeta-tabla">
-                <!--Tabla de convenios (las filas las genera app.js)-->
+                <!--Tabla de convenios-->
                 <table>
                     <thead>
                         <tr>
                             <th>Código</th>
-                            <th>Nombre del convenio</th>
                             <th>Entidad receptora</th>
                             <th>Fecha de inicio</th>
                             <th>Fecha de fin</th>
+                            <th>Carreras</th>
                             <th>Estado</th>
                             <th></th>
                         </tr>
                     </thead>
-                    <tbody id="rows"></tbody>
+                    <tbody>
+                        <tr>
+                            <td class="nombre">CV-2025-007</td>
+                            <td>Municipio de Naranjito</td>
+                            <td>2025-12-20</td>
+                            <td>2026-12-20</td>
+                            <td>2 carreras</td>
+                            <td><span class="badge activo">Vigente</span></td>
+                            <td class="acciones">
+                                <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="nombre">CV-2026-001</td>
+                            <td>Servicios Andinos S.A.</td>
+                            <td>2026-02-01</td>
+                            <td>2027-02-01</td>
+                            <td>3 carreras</td>
+                            <td><span class="badge activo">Vigente</span></td>
+                            <td class="acciones">
+                                <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="nombre">CV-2026-002</td>
+                            <td>AgroSur S.A.</td>
+                            <td>2026-03-10</td>
+                            <td>2027-03-10</td>
+                            <td>1 carrera</td>
+                            <td><span class="badge activo">Vigente</span></td>
+                            <td class="acciones">
+                                <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="nombre">CV-2026-003</td>
+                            <td>Claro Ecuador</td>
+                            <td>2026-10-02</td>
+                            <td>2027-10-02</td>
+                            <td>2 carreras</td>
+                            <td><span class="badge en-curso">En revisión</span></td>
+                            <td class="acciones">
+                                <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="nombre">CV-2024-004</td>
+                            <td>Clínica Santa Elena</td>
+                            <td>2024-06-01</td>
+                            <td>2025-06-01</td>
+                            <td>1 carrera</td>
+                            <td><span class="badge vencido">Vencido</span></td>
+                            <td class="acciones">
+                                <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                            </td>
+                        </tr>
+                    </tbody>
                 </table>
             </div>
 
             <div class="pie-tabla">
-                <span class="contador" id="count"></span>
+                <span class="contador" id="count">Mostrando 5 de 5 registros</span>
                 <div class="paginacion">
                     <button type="button" class="btn-paginacion"><i class="bi bi-chevron-left"></i>Anterior</button>
                     <button type="button" class="btn-paginacion">Siguiente<i class="bi bi-chevron-right"></i></button>
@@ -109,26 +173,6 @@
             </div>
         </main>
     </div>
-
-    <!--FORMULARIO EMERGENTE (se mantiene el original)-->
-    <div class="modal-backdrop" id="modal">
-        <form class="modal" id="recordForm">
-            <div class="modal-head">
-                <h2>Registrar convenio</h2><button type="button" class="close" onclick="closeModal()">×</button>
-            </div><label>Nombre del convenio<input name="name" required
-                    placeholder="Nombre del convenio"></label><label>Entidad receptora<input name="entity" required
-                    placeholder="Nombre de la entidad"></label>
-            <div class="two"><label>Fecha de inicio<input name="start" type="date" required></label><label>Fecha de
-                    fin<input name="end" type="date" required></label></div><label>Estado<select name="status">
-                    <option>Vigente</option>
-                    <option>En revisión</option>
-                    <option>Vencido</option>
-                </select></label>
-            <div class="modal-actions"><button type="button" class="secondary"
-                    onclick="closeModal()">Cancelar</button><button class="primary">Guardar convenio</button></div>
-        </form>
-    </div>
-
-    <script src="js/validaciones-convenios-entidades.js"></script>
+    <script src="js/filtro-tabla.js"></script>
 </body>
 </html>

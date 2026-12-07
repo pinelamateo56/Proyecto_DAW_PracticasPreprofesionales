@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,8 +8,8 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="css/estilosGlobales.css">
     <link rel="stylesheet" href="css/estilosPracticas.css">
-    <link rel="stylesheet" href="css/modal.css">
 </head>
+
 <body>
 
     <aside class="sidebar">
@@ -27,8 +28,10 @@
 
             <p class="menu-titulo">Convenios</p>
             <a href="convenios.html" class="menu-item"><i class="bi bi-file-earmark-text"></i>Convenios</a>
-            <a href="entidadesReceptoras.html" class="menu-item activo"><i class="bi bi-building"></i>Entidades receptoras</a>
-            <a href="TutoresEmpresariales.html" class="menu-item"><i class="bi bi-person-check"></i>Tutores empresariales</a>
+            <a href="entidades.html" class="menu-item activo"><i class="bi bi-building"></i>Entidades
+                receptoras</a>
+            <a href="TutoresEmpresariales.html" class="menu-item"><i class="bi bi-person-check"></i>Tutores
+                empresariales</a>
             <a href="carreras.html" class="menu-item"><i class="bi bi-mortarboard"></i>Carreras</a>
             <a href="documentos.html" class="menu-item"><i class="bi bi-paperclip"></i>Documentos</a>
 
@@ -64,7 +67,7 @@
                     <h1>Entidades receptoras</h1>
                     <p class="subtitulo">Administración de empresas e instituciones donde se realizan las prácticas.</p>
                 </div>
-                <button type="button" class="btn-registrar" onclick="openModal()"><i class="bi bi-plus"></i>Registrar entidad</button>
+                <a href="entidades-registro.html"><button type="button" class="btn-registrar"><i class="bi bi-plus"></i>Registrar entidad</button></a>
             </div>
 
             <div class="tollbar">
@@ -82,25 +85,96 @@
             </div>
 
             <div class="tarjeta-tabla">
-                <!--Tabla de entidades (las filas las genera app.js)-->
+                <!--Tabla de entidades receptoras-->
                 <table>
                     <thead>
                         <tr>
-                            <th>Nombre de la entidad</th>
+                            <th>Razón social</th>
                             <th>RUC</th>
-                            <th>Representante</th>
-                            <th>Correo electrónico</th>
-                            <th>Teléfono</th>
+                            <th>Sector</th>
+                            <th>Ciudad</th>
+                            <th>Persona de contacto</th>
                             <th>Estado</th>
                             <th></th>
                         </tr>
                     </thead>
-                    <tbody id="rows"></tbody>
+                    <tbody>
+                        <!--ENTIDAD 1-->
+                        <tr>
+                            <td class="nombre">Servicios Andinos S.A.</td>
+                            <td>0990000003001</td>
+                            <td>Privado</td>
+                            <td>Guayaquil</td>
+                            <td>Pedro Vera</td>
+                            <td><span class="badge activo">Activa</span></td>
+                            <td class="acciones">
+                                <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                            </td>
+                        </tr>
+
+                        <!--ENTIDAD 2-->
+                        <tr>
+                            <td class="nombre">Claro Ecuador</td>
+                            <td>0990000002001</td>
+                            <td>Privado</td>
+                            <td>Guayaquil</td>
+                            <td>Carlos Pérez</td>
+                            <td><span class="badge activo">Activa</span></td>
+                            <td class="acciones">
+                                <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                            </td>
+                        </tr>
+
+                        <!--ENTIDAD 3-->
+                        <tr>
+                            <td class="nombre">Municipio de Naranjito</td>
+                            <td>0960000010001</td>
+                            <td>Público</td>
+                            <td>Naranjito</td>
+                            <td>Marta Suárez</td>
+                            <td><span class="badge activo">Activa</span></td>
+                            <td class="acciones">
+                                <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                            </td>
+                        </tr>
+
+                        <!--ENTIDAD 4-->
+                        <tr>
+                            <td class="nombre">AgroSur S.A.</td>
+                            <td>0990000004001</td>
+                            <td>Privado</td>
+                            <td>Milagro</td>
+                            <td>Luis Peña</td>
+                            <td><span class="badge activo">Activa</span></td>
+                            <td class="acciones">
+                                <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                            </td>
+                        </tr>
+
+                        <!--ENTIDAD 5-->
+                        <tr>
+                            <td class="nombre">Clínica Santa Elena</td>
+                            <td>2490000005001</td>
+                            <td>Privado</td>
+                            <td>Santa Elena</td>
+                            <td>Sofía Mendoza</td>
+                            <td><span class="badge inactivo">Inactiva</span></td>
+                            <td class="acciones">
+                                <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                            </td>
+                        </tr>
+                    </tbody>
                 </table>
             </div>
 
             <div class="pie-tabla">
-                <span class="contador" id="count"></span>
+                <!--Cuántas entidades hay + botones de anterior y siguiente-->
+                <span class="contador" id="count">Mostrando 5 de 5 registros</span>
                 <div class="paginacion">
                     <button type="button" class="btn-paginacion"><i class="bi bi-chevron-left"></i>Anterior</button>
                     <button type="button" class="btn-paginacion">Siguiente<i class="bi bi-chevron-right"></i></button>
@@ -109,27 +183,7 @@
         </main>
     </div>
 
-    <!--FORMULARIO EMERGENTE (se mantiene el original)-->
-    <div class="modal-backdrop" id="modal">
-        <form class="modal" id="recordForm">
-            <div class="modal-head">
-                <h2>Registrar entidad receptora</h2><button type="button" class="close"
-                    onclick="closeModal()">×</button>
-            </div><label>Nombre de la entidad<input name="name" required
-                    placeholder="Nombre de la empresa o institución"></label><label>RUC<input name="ruc" required
-                    placeholder="RUC"></label><label>Representante<input name="representative" required
-                    placeholder="Nombre del representante"></label><label>Correo electrónico<input name="email"
-                    type="email" required placeholder="correo@empresa.com"></label>
-            <div class="two"><label>Teléfono<input name="phone" required
-                        placeholder="Teléfono"></label><label>Estado<select name="status">
-                        <option>Activa</option>
-                        <option>Inactiva</option>
-                    </select></label></div>
-            <div class="modal-actions"><button type="button" class="secondary"
-                    onclick="closeModal()">Cancelar</button><button class="primary">Guardar entidad</button></div>
-        </form>
-    </div>
-
-    <script src="js/validaciones-convenios-entidades.js"></script>
+    <script src="js/filtro-tabla.js"></script>
 </body>
+
 </html>

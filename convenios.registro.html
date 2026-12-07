@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar convenio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/estilosGlobales.css">
+    <link rel="stylesheet" href="css/estilosPracticas.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <!--Menu lateral + logo-->
+        <div class="marca">
+            <div class="marca-icono"><i class="bi bi-mortarboard"></i></div>
+            <div class="marca-texto">
+                <strong>Practicas</strong>
+                <span>Gestión institucional</span>
+            </div>
+        </div>
+
+        <nav class="menu">
+            <p class="menu-titulo">General</p>
+            <a href="index.html" class="menu-item"><i class="bi bi-grid"></i>Panel general</a>
+
+            <p class="menu-titulo">Convenios</p>
+            <a href="convenios.html" class="menu-item activo"><i class="bi bi-file-earmark-text"></i>Convenios</a>
+            <a href="entidadesReceptoras.html" class="menu-item"><i class="bi bi-building"></i>Entidades
+                receptoras</a>
+            <a href="TutoresEmpresariales.html" class="menu-item"><i class="bi bi-person-check"></i>Tutores
+                empresariales</a>
+            <a href="carreras.html" class="menu-item"><i class="bi bi-mortarboard"></i>Carreras</a>
+            <a href="documentos.html" class="menu-item"><i class="bi bi-paperclip"></i>Documentos</a>
+
+            <p class="menu-titulo">Estudiantes</p>
+            <a href="estudiantes.html" class="menu-item"><i class="bi bi-people"></i>Estudiantes</a>
+            <a href="#" class="menu-item"><i class="bi bi-clock"></i>Seguimiento de horas</a>
+
+            <p class="menu-titulo">Institucional</p>
+            <a href="#" class="menu-item"><i class="bi bi-bar-chart"></i>Reportes y validación</a>
+        </nav>
+    </aside>
+
+    <div class="principal">
+        <header class="topbar">
+            <!--Donde estoy, titulo, usuario-->
+            <div class="topbar-izquierda">
+                <button class="btn-menu" type="button" aria-label="Abrir menú">
+                    <i class="bi bi-list"></i>
+                </button>
+                <span class="topbar-titulo">Convenios / Registro</span>
+            </div>
+
+            <div class="topbar-usuario">
+                <span class="usuario-nombre">Coordinación académica</span>
+                <div class="usuario-avatar">CA</div>
+            </div>
+        </header>
+
+        <main class="contenido">
+
+            <a href="convenios.html" class="volver-listado"><i class="bi bi-chevron-left"></i>Volver al listado</a>
+
+            <div class="registros">
+                <div class="titulo-subtitulo">
+                    <h1>Registrar convenio</h1>
+                    <p class="subtitulo">Completa los datos del nuevo registro.</p>
+                </div>
+            </div>
+
+            <div class="contenedor-formulario">
+                <!--FORMULARIO DEL CONVENIO (novalidate: las validaciones las hace JavaScript)-->
+                <p class="obligatorio">* Campo obligatorio</p>
+                <h4>Datos del convenio</h4>
+
+                <form action="" class="formulario" id="formConvenio" novalidate>
+                    <div class="fila tres-columnas">
+                        <div class="campo">
+                            <label for="codigo">Código *</label>
+                            <input type="text" name="codigo" id="codigo">
+                            <span class="error" id="error-codigo"></span>
+                        </div>
+                        <div class="campo">
+                            <label for="entidad">Entidad receptora *</label>
+                            <select class="select-estudiante" name="entidad" id="entidad">
+                                <option value="">Seleccione...</option>
+                                <option value="servicios-andinos" data-estado="activa">Servicios Andinos S.A.</option>
+                                <option value="claro" data-estado="activa">Claro Ecuador</option>
+                                <option value="municipio-naranjito" data-estado="activa">Municipio de Naranjito</option>
+                                <option value="agrosur" data-estado="activa">AgroSur S.A.</option>
+                                <option value="clinica-santa-elena" data-estado="inactiva">Clínica Santa Elena</option>
+                            </select>
+                            <span class="error" id="error-entidad"></span>
+                        </div>
+                        <div class="campo">
+                            <label for="fechaInicio">Fecha de inicio *</label>
+                            <input type="date" name="fechaInicio" id="fechaInicio">
+                            <span class="error" id="error-fechaInicio"></span>
+                        </div>
+                    </div>
+
+                    <div class="fila tres-columnas">
+                        <div class="campo">
+                            <label for="fechaFin">Fecha de fin *</label>
+                            <input type="date" name="fechaFin" id="fechaFin">
+                            <span class="error" id="error-fechaFin"></span>
+                        </div>
+                        <div class="campo">
+                            <label for="estado">Estado *</label>
+                            <select class="select-estudiante" name="estado" id="estado">
+                                <option value="">Seleccione...</option>
+                                <option value="vigente">Vigente</option>
+                                <option value="revision">En revisión</option>
+                                <option value="vencido">Vencido</option>
+                            </select>
+                            <span class="error" id="error-estado"></span>
+                        </div>
+                    </div>
+
+                    <h4 class="seccion">Carreras asociadas</h4>
+
+                    <div class="campo">
+                        <p class="etiqueta-grupo" id="etiqueta-carreras">Carreras que participan *</p>
+                        <div class="opciones-carrera" id="carreras" role="group" aria-labelledby="etiqueta-carreras" tabindex="-1">
+                            <label class="carrera-opcion"><input type="checkbox" name="carrera" value="software">Software</label>
+                            <label class="carrera-opcion"><input type="checkbox" name="carrera" value="sistemas">Sistemas de Información</label>
+                            <label class="carrera-opcion"><input type="checkbox" name="carrera" value="contabilidad">Contabilidad</label>
+                            <label class="carrera-opcion"><input type="checkbox" name="carrera" value="administracion">Administración</label>
+                            <label class="carrera-opcion"><input type="checkbox" name="carrera" value="diseno">Diseño Gráfico</label>
+                        </div>
+                        <span class="error" id="error-carreras"></span>
+                    </div>
+                </form>
+
+                <div class="botones">
+                    <button type="submit" class="btn btn-guardar" form="formConvenio">Guardar</button>
+                    <button type="button" class="btn btn-cancelar" onclick="location.href='convenios.html'">Cancelar</button>
+                </div>
+
+                <div class="mensaje-exito" id="mensaje-exito">
+                    <!--Mensaje que se mostrará cuando todo esté correcto-->
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="js/validaciones-comunes.js"></script>
+    <script src="js/validaciones-convenio.js"></script>
+</body>
+
+</html>
