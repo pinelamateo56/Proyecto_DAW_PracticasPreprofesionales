@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutores empresariales</title>
+    <!-- Iconos de Bootstrap Icons para el menú, buscador y acciones -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Hojas de estilo globales, del módulo de prácticas y específicas de tutores -->
+    <link rel="stylesheet" href="css/estilosGlobales.css">
+    <link rel="stylesheet" href="css/estilosPracticas.css">
+    <link rel="stylesheet" href="css/estilosTutoresEmpresariales.css">
+</head>
+<body>
+    <!-- Barra lateral de navegación institucional del sistema -->
+    <aside class="sidebar">
+        <!-- Encabezado con el logotipo y nombre del sistema -->
+        <div class="marca">
+            <div class="marca-icono"><i class="bi bi-mortarboard"></i></div>
+            <div class="marca-texto">
+                <strong>Prácticas</strong>
+                <span>Gestión institucional</span>
+            </div>
+        </div>
+
+        <!-- Menú principal agrupado por secciones -->
+        <nav class="menu">
+            <p class="menu-titulo">General</p>
+            <a href="index.html" class="menu-item"><i class="bi bi-grid"></i>Panel general</a>
+
+            <p class="menu-titulo">Convenios</p>
+            <a href="convenios.html" class="menu-item"><i class="bi bi-file-earmark-text"></i>Convenios</a>
+            <a href="entidadesReceptoras.html" class="menu-item"><i class="bi bi-building"></i>Entidades receptoras</a>
+            <a href="TutoresEmpresariales.html" class="menu-item active"><i class="bi bi-person-check"></i>Tutores empresariales</a>
+            <a href="carreras.html" class="menu-item"><i class="bi bi-mortarboard"></i>Carreras</a>
+            <a href="documentos.html" class="menu-item"><i class="bi bi-paperclip"></i>Documentos</a>
+
+            <p class="menu-titulo">Estudiantes</p>
+            <a href="estudiantes.html" class="menu-item"><i class="bi bi-people"></i>Estudiantes</a>
+            <a href="seguimiento_horas.html" class="menu-item"><i class="bi bi-clock"></i>Seguimiento de horas</a>
+
+            <p class="menu-titulo">Institucional</p>
+            <a href="#" class="menu-item"><i class="bi bi-bar-chart"></i>Reportes y validación</a>
+        </nav>
+    </aside>
+
+    <!-- Contenedor principal a la derecha de la barra lateral -->
+    <div class="principal">
+        <!-- Barra superior con botón de menú, título de sección y usuario actual -->
+        <header class="topbar">
+            <div class="topbar-izquierda">
+                <button class="btn-menu" type="button" aria-label="Abrir menú">
+                    <i class="bi bi-list"></i>
+                </button>
+                <span class="topbar-titulo">Tutores empresariales</span>
+            </div>
+
+            <div class="topbar-usuario">
+                <span class="usuario-nombre">Coordinación académica</span>
+                <div class="usuario-avatar">CA</div>
+            </div>
+        </header>
+
+        <!-- Contenido principal de la vista de consulta y gestión de tutores -->
+        <main class="contenido">
+            <!-- Encabezado de la sección y botón para ir al formulario de registro -->
+            <div class="registros">
+                <div class="titulo-subtitulo">
+                    <h1>Tutores empresariales</h1>
+                    <p class="subtitulo">Responsables de supervisar a los estudiantes dentro de cada entidad.</p>
+                </div>
+                <a href="RegistroTutoresEmpresariales.html">
+                    <button type="button" class="btn-registrar"><i class="bi bi-plus"></i>Registrar tutor</button>
+                </a>
+            </div>
+
+            <!-- Barra de herramientas: búsqueda por texto y filtro por estado -->
+            <div class="tollbar">
+                <div class="buscador">
+                    <i class="bi bi-search"></i>
+                    <input type="text" id="buscarTutor" placeholder="Buscar en tutores empresariales">
+                </div>
+
+                <select class="filtro" name="estado" id="filtroEstado">
+                    <option value="">Todos los estados</option>
+                    <option value="activo">Activo</option>
+                    <option value="inactivo">Inactivo</option>
+                </select>
+            </div>
+
+            <!-- Panel oculto por defecto que se muestra al pulsar "Editar" en una fila de la tabla -->
+            <div id="panelEditarTutor" class="panel-edicion" style="display: none;">
+                <h2>Editar tutor empresarial</h2>
+                <p class="subtitulo">Modifique los datos y guarde los cambios.</p>
+
+                <!-- novalidate permite que JavaScript controle y muestre los mensajes de error -->
+                <form id="formEditarTutor" novalidate>
+                    <!-- Guarda el correo original para ubicar el registro exacto en el arreglo -->
+                    <input type="hidden" id="editCorreoOriginal">
+
+                    <!-- Primera fila de campos en cuadrícula de 3 columnas -->
+                    <div class="fila-campos fila-tres">
+                        <div class="campo">
+                            <label for="editNombreTutor">Nombre completo <span>*</span></label>
+                            <input type="text" id="editNombreTutor" name="editNombreTutor">
+                            <small class="error-campo" id="errorEditNombre"></small>
+                        </div>
+
+                        <div class="campo">
+                            <label for="editEntidadReceptora">Entidad receptora <span>*</span></label>
+                            <select id="editEntidadReceptora" name="editEntidadReceptora">
+                                <option value="">Seleccione...</option>
+                                <option value="Servicios Andinos S.A.">Servicios Andinos S.A.</option>
+                                <option value="AgroSur S.A.">AgroSur S.A.</option>
+                                <option value="Tecnología del Pacífico Cía. Ltda.">Tecnología del Pacífico Cía. Ltda.</option>
+                            </select>
+                            <small class="error-campo" id="errorEditEntidad"></small>
+                        </div>
+
+                        <div class="campo">
+                            <label for="editCargoTutor">Cargo <span>*</span></label>
+                            <input type="text" id="editCargoTutor" name="editCargoTutor">
+                            <small class="error-campo" id="errorEditCargo"></small>
+                        </div>
+                    </div>
+
+                    <!-- Segunda fila de campos en cuadrícula de 2 columnas -->
+                    <div class="fila-campos fila-dos">
+                        <div class="campo">
+                            <label for="editCorreoTutor">Correo electrónico <span>*</span></label>
+                            <input type="email" id="editCorreoTutor" name="editCorreoTutor">
+                            <small class="error-campo" id="errorEditCorreo"></small>
+                        </div>
+
+                        <div class="campo">
+                            <label for="editEstadoTutor">Estado <span>*</span></label>
+                            <select id="editEstadoTutor" name="editEstadoTutor">
+                                <option value="">Seleccione...</option>
+                                <option value="activo">Activo</option>
+                                <option value="inactivo">Inactivo</option>
+                            </select>
+                            <small class="error-campo" id="errorEditEstado"></small>
+                        </div>
+                    </div>
+
+                    <!-- Botones para confirmar la edición o cerrarla sin guardar -->
+                    <div class="acciones-form">
+                        <button type="submit" class="btn-primario">Actualizar</button>
+                        <button type="button" id="btnCancelarEdicion" class="btn-cancelar">Cancelar</button>
+                    </div>
+
+                    <!-- Contenedor accesible para mensajes de validación o confirmación en la edición -->
+                    <div id="mensajeEdicion" class="mensaje" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+
+            <!-- Contenedor de la tabla donde JavaScript inyecta las filas de tutores -->
+            <div class="tarjeta-tabla">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No.</th>
+                            <th>Tutor</th>
+                            <th>Entidad</th>
+                            <th>Cargo</th>
+                            <th>Correo</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaTutores"></tbody>
+                </table>
+                <!-- Mensaje mostrado cuando el filtro o búsqueda no arroja coincidencias -->
+                <p id="sinTutores" style="display: none; text-align: center; padding: 12px;">No hay tutores para mostrar.</p>
+            </div>
+
+            <!-- Pie de tabla con el contador dinámico de registros -->
+            <div class="pie-tabla">
+                <span class="contador" id="contadorRegistros">Mostrando 0 de 0 registros</span>
+            </div>
+        </main>
+    </div>
+
+    <!-- Script encargado de cargar datos, filtrar, validar, editar y eliminar tutores -->
+    <script src="js/validaciones-TutoresEmpresariales.js"></script>
+</body>
+</html>

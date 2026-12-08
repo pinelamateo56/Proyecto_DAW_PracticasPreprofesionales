@@ -1,0 +1,251 @@
+/* Enlace superior para regresar al listado principal */
+.volver-enlace {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin-bottom: 14px;
+    color: #94a3b8;
+}
+
+.formulario-tutor{
+    max-width: 75%;
+}
+
+/* Ilumina el enlace al pasar el cursor encima */
+.volver-enlace:hover {
+    color: #f8fafc;
+}
+
+/* Título principal del encabezado del formulario */
+.encabezado-form h1 {
+    color: #f8fafc;
+    margin-bottom: 4px;
+}
+
+/* Texto descriptivo debajo de títulos */
+.encabezado-form .subtitulo {
+    color: #94a3b8;
+    margin-bottom: 10px;
+}
+
+/* Nota que explica el significado del asterisco (*) */
+.nota-obligatorio {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    margin-bottom: 18px;
+}
+
+/* Resalta en rojo los asteriscos de campos obligatorios */
+.nota-obligatorio span,
+.campo label span {
+    color: #f87171;
+    font-weight: 600;
+}
+
+/* Subtítulo de sección dentro del formulario */
+.seccion-form {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #f8fafc;
+    margin-bottom: 14px;
+}
+
+/* Contenedor en cuadrícula (CSS Grid) para organizar filas de campos */
+.fila-campos {
+    display: grid;
+    gap: 18px;
+    margin-bottom: 16px;
+}
+
+/* Fila dividida en 3 columnas iguales */
+.fila-tres {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Fila dividida en 2 columnas iguales */
+.fila-dos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* En pantallas de hasta 820px, apila los campos en 1 sola columna para mejorar la lectura */
+@media (max-width: 820px) {
+    .fila-tres,
+    .fila-dos {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Agrupa etiqueta, control de formulario y mensaje de error en vertical */
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Etiqueta de cada campo */
+.campo label {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #e2e8f0;
+    margin-bottom: 6px;
+}
+
+/* Apariencia oscura común para inputs de texto/correo y listas desplegables (select) */
+.campo input,
+.campo select {
+    padding: 0.75rem 0.75rem;
+    border-radius: 6px;
+    border: 1px solid #2b3a55;
+    background-color: #0b1628;
+    color: #f8fafc;
+    font-size: 0.92rem;
+}
+
+/* Borde celeste al enfocar el campo para dar retroalimentación visual */
+.campo input:focus,
+.campo select:focus {
+    outline: none;
+    border-color: #38bdf8;
+}
+
+/* Resalta en rojo el campo específico que falló la validación en JavaScript */
+.campo input.campo-error,
+.campo select.campo-error {
+    border-color: #ef4444;
+    background-color: rgba(239, 68, 68, 0.06);
+}
+
+/* Área reservada debajo de cada campo para mostrar errores sin mover demasiado el diseño */
+.error-campo {
+    min-height: 18px;
+    font-size: 0.78rem;
+    color: #fca5a5;
+    margin-top: 4px;
+}
+
+/* Contenedor horizontal para los botones de acción del formulario */
+.acciones-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Botón principal (Guardar / Actualizar) con contraste sobre fondo oscuro */
+.btn-primario {
+    background-color: #8ab4f8;
+    color: #081224;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Aclara ligeramente el botón principal al pasar el cursor */
+.btn-primario:hover {
+    background-color: #a8c7fa;
+}
+
+/* Botón secundario (Cancelar) */
+.btn-cancelar {
+    background-color: #0b1628;
+    color: #e2e8f0;
+    border: 1px solid #2b3a55;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+/* Efecto hover del botón Cancelar */
+.btn-cancelar:hover {
+    background-color: #162642;
+}
+
+/* Caja de aviso general oculta por defecto hasta que JavaScript le asigna .danger o .success */
+.mensaje {
+    margin-top: 16px;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 0.88rem;
+    display: none;
+}
+
+/* Estilo de alerta roja cuando hay errores de validación */
+.mensaje.danger {
+    display: block;
+    background-color: rgba(239, 68, 68, 0.16);
+    border: 1px solid #ef4444;
+    color: #fca5a5;
+}
+
+/* Estilo de confirmación verde cuando el registro se guarda correctamente */
+.mensaje.success {
+    display: block;
+    background-color: rgba(34, 197, 94, 0.16);
+    border: 1px solid #22c55e;
+    color: #86efac;
+}
+
+/* Tarjeta contenedora del panel de edición en la vista de listado */
+.panel-edicion {
+    background-color: #0f1c33;
+    border: 1px solid #2b3a55;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 18px;
+}
+
+/* Título dentro del panel de edición */
+.panel-edicion h2 {
+    color: #f8fafc;
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+}
+
+/* Contenedor flexible para alinear los botones Editar y Eliminar en cada fila */
+.acciones-celda {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+/* Botón de acción Editar en la tabla */
+.btn-editar {
+    background-color: rgba(56, 189, 248, 0.14);
+    color: #7dd3fc;
+    border: 1px solid #38bdf8;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Invierte colores al pasar el cursor sobre Editar */
+.btn-editar:hover {
+    background-color: #38bdf8;
+    color: #081224;
+}
+
+/* Botón de acción Eliminar en la tabla */
+.btn-eliminar {
+    background-color: rgba(239, 68, 68, 0.14);
+    color: #fca5a5;
+    border: 1px solid #ef4444;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Resalta en rojo sólido al pasar el cursor sobre Eliminar */
+.btn-eliminar:hover {
+    background-color: #ef4444;
+    color: #ffffff;
+}

@@ -1,0 +1,166 @@
+
+:root {
+    --seg-completadas: #86d9a1;
+    --seg-en-curso: #7fb0ee;
+    --seg-pendientes: #f0c27b;
+    --seg-sin-asignar: #64748b;
+}
+ 
+/* ===== Resaltar la página actual en el menú =====*/
+.menu-item.activo {
+    background-color: var(--activo);
+    color: var(--acento);
+    font-weight: 600;
+}
+ 
+/* ===== Contenido ===== */
+.contenido {
+    padding: 2.5rem;
+}
+ 
+.contenido h1 {
+    font-size: 36px;
+    margin-bottom: 0.5rem;
+}
+ 
+.subtitulo {
+    font-size: 18px;
+    color: var(--texto-suave);
+    margin-bottom: 2rem;
+}
+ 
+/* ===== Indicadores principales =====*/
+.resumen {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1px;
+    background: var(--borde);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    overflow: hidden;
+}
+ 
+.resumen-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1.5rem;
+    background: var(--superficie);
+}
+ 
+.resumen-etiqueta {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--texto-suave);
+}
+ 
+.resumen-valor {
+    font-size: 36px;
+    line-height: 1.1;
+}
+ 
+/* ===== Dos columnas ===== */
+.panel-columnas {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 2.5rem;
+    margin-top: 2.5rem;
+}
+ 
+.columna {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    min-width: 0;
+}
+ 
+.bloque h2 {
+    font-size: 20px;
+    margin-bottom: 1.25rem;
+}
+ 
+/* ===== Barra de estado de las prácticas ===== */
+.barra-estado {
+    display: flex;
+    gap: 2px;
+    height: 16px;
+    border-radius: 999px;
+    overflow: hidden;
+}
+ 
+.segmento {
+    height: 100%;
+}
+ 
+.segmento.completadas  { flex: 38; background: var(--seg-completadas); }
+.segmento.en-curso     { flex: 74; background: var(--seg-en-curso); }
+.segmento.pendientes   { flex: 21; background: var(--seg-pendientes); }
+.segmento.sin-asignar  { flex: 12; background: var(--seg-sin-asignar); }
+ 
+.leyenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
+    margin-top: 1rem;
+    list-style: none;
+    font-size: 18px;
+}
+ 
+.leyenda li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+ 
+.leyenda strong {
+    color: var(--texto);
+}
+ 
+.punto {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+}
+ 
+.punto.completadas  { background: var(--seg-completadas); }
+.punto.en-curso     { background: var(--seg-en-curso); }
+.punto.pendientes   { background: var(--seg-pendientes); }
+.punto.sin-asignar  { background: var(--seg-sin-asignar); }
+ 
+/* ===== Listas (convenios por vencer y actividad reciente) ===== */
+.lista {
+    list-style: none;
+}
+ 
+.lista-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--borde);
+    font-size: 18px;
+}
+ 
+.tiempo {
+    flex-shrink: 0;
+    font-size: 16px;
+    color: var(--texto-suave);
+}
+ 
+.etiqueta-fecha {
+    flex-shrink: 0;
+    padding: 0.25rem 0.75rem;
+    background: var(--borde);
+    color: var(--texto-suave);
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 600;
+}
+ 
+/* ===== Pantallas pequeñas ===== */
+@media (max-width: 1000px) {
+    .panel-columnas {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel general</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/estilosGlobales.css">
+    <link rel="stylesheet" href="css/estilosIndex.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <!--Menu lateral + logo-->
+        <div class="marca">
+            <div class="marca-icono"><i class="bi bi-mortarboard"></i></div>
+            <div class="marca-texto">
+                <strong>Practicas</strong>
+                <span>Gestión institucional</span>
+            </div>
+        </div>
+
+        <nav class="menu">
+            <p class="menu-titulo">General</p>
+            <a href="index.html" class="menu-item activo"><i class="bi bi-grid"></i>Panel general</a>
+
+            <p class="menu-titulo">Convenios</p>
+            <a href="convenios.html" class="menu-item"><i class="bi bi-file-earmark-text"></i>Convenios</a>
+            <a href="entidadesReceptoras.html" class="menu-item"><i class="bi bi-building"></i>Entidades receptoras</a>
+            <a href="TutoresEmpresariales.html" class="menu-item"><i class="bi bi-person-check"></i>Tutores empresariales</a>
+            <a href="carreras.html" class="menu-item"><i class="bi bi-mortarboard"></i>Carreras</a>
+            <a href="documentos.html" class="menu-item"><i class="bi bi-paperclip"></i>Documentos</a>
+
+            <p class="menu-titulo">Estudiantes</p>
+            <a href="estudiantes.html" class="menu-item"><i class="bi bi-people"></i>Estudiantes</a>
+            <a href="seguimiento_horas.html" class="menu-item"><i class="bi bi-clock"></i>Seguimiento de horas</a>
+
+            <p class="menu-titulo">Institucional</p>
+            <a href="#" class="menu-item"><i class="bi bi-bar-chart"></i>Reportes y validación</a>
+        </nav>
+    </aside>
+
+    <div class="principal">
+        <header class="topbar">
+            <!--Donde estoy, titulo, usuario-->
+            <div class="topbar-izquierda">
+                <button class="btn-menu" type="button" aria-label="Abrir menú">
+                    <i class="bi bi-list"></i>
+                </button>
+                <span class="topbar-titulo">Panel general</span>
+            </div>
+
+            <div class="topbar-usuario">
+                <span class="usuario-nombre">Coordinación académica</span>
+                <div class="usuario-avatar">CA</div>
+            </div>
+        </header>
+
+        <main class="contenido">
+
+            <h1>Panel general</h1>
+            <p class="subtitulo">Estado de las prácticas preprofesionales, período 2026-II.</p>
+
+            <!--Indicadores principales-->
+            <section class="resumen">
+                <div class="resumen-item">
+                    <span class="resumen-etiqueta">Estudiantes</span>
+                    <strong class="resumen-valor">145</strong>
+                </div>
+                <div class="resumen-item">
+                    <span class="resumen-etiqueta">En prácticas</span>
+                    <strong class="resumen-valor">74</strong>
+                </div>
+                <div class="resumen-item">
+                    <span class="resumen-etiqueta">Convenios activos</span>
+                    <strong class="resumen-valor">12</strong>
+                </div>
+                <div class="resumen-item">
+                    <span class="resumen-etiqueta">Horas registradas</span>
+                    <strong class="resumen-valor">18 640</strong>
+                </div>
+                <div class="resumen-item">
+                    <span class="resumen-etiqueta">Completadas</span>
+                    <strong class="resumen-valor">38</strong>
+                </div>
+            </section>
+
+            <div class="panel-columnas">
+
+                <!--Columna izquierda-->
+                <div class="columna">
+                    <section class="bloque">
+                        <h2>Estado de las prácticas</h2>
+
+                        <div class="barra-estado" role="img" aria-label="Completadas 38, en curso 74, pendientes 21, sin asignar 12">
+                            <span class="segmento completadas"></span>
+                            <span class="segmento en-curso"></span>
+                            <span class="segmento pendientes"></span>
+                            <span class="segmento sin-asignar"></span>
+                        </div>
+
+                        <ul class="leyenda">
+                            <li><span class="punto completadas"></span>Completadas <strong>38</strong></li>
+                            <li><span class="punto en-curso"></span>En curso <strong>74</strong></li>
+                            <li><span class="punto pendientes"></span>Pendientes <strong>21</strong></li>
+                            <li><span class="punto sin-asignar"></span>Sin asignar <strong>12</strong></li>
+                        </ul>
+                    </section>
+
+                    <section class="bloque">
+                        <h2>Convenios por vencer</h2>
+
+                        <ul class="lista">
+                            <li class="lista-item">
+                                <span><strong>CV-2025-007</strong> · Municipio de Naranjito</span>
+                                <span class="etiqueta-fecha">Vence 20 dic 2026</span>
+                            </li>
+                        </ul>
+                    </section>
+                </div>
+
+                <!--Columna derecha-->
+                <div class="columna">
+                    <section class="bloque">
+                        <h2>Actividad reciente</h2>
+
+                        <ul class="lista">
+                            <li class="lista-item">
+                                <span>Luis Quimí completó sus 240 horas</span>
+                                <span class="tiempo">Hace 2 h</span>
+                            </li>
+                            <li class="lista-item">
+                                <span>Andrea Salazar fue asignada a Servicios Andinos</span>
+                                <span class="tiempo">Ayer</span>
+                            </li>
+                            <li class="lista-item">
+                                <span>Se cargó una carta de renovación</span>
+                                <span class="tiempo">Ayer</span>
+                            </li>
+                            <li class="lista-item">
+                                <span>Nueva entidad: AgroSur S.A.</span>
+                                <span class="tiempo">Hace 3 d</span>
+                            </li>
+                            <li class="lista-item">
+                                <span>Convenio CV-2025-007 próximo a vencer</span>
+                                <span class="tiempo">Hace 5 d</span>
+                            </li>
+                        </ul>
+                    </section>
+                </div>
+
+            </div>
+        </main>
+    </div>
+</body>
+</html>

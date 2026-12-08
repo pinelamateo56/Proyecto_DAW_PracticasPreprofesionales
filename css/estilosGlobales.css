@@ -1,0 +1,160 @@
+:root{
+    --fondo: #0f172a; 
+    --superficie: #111c2e;
+    --borde: #243247;
+    --texto: #e5e7eb; 
+    --texto-suave: #94a3b8;
+    --acento: #2dd4bf; 
+    --activo: #1b2a42; 
+    --acento-fondo: #2dd4bf; 
+    --avatar-fondo: #16315a;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    min-height: 100vh;
+    background-color: var(--fondo); 
+    color: var(--texto);
+    font-family: "segoe ui", sans-serif, system-ui;
+}
+
+.sidebar{
+    max-width: 240px;
+    width: 100%;
+    flex-shrink: 0; /*Evita que el sidebar se reduzca*/
+    background-color: var(--superficie);
+    border-right: 1px solid var(--borde);
+    padding: 1rem;
+    position: sticky; /*Se queda en su lugar al scrollear*/
+    top: 0;
+    height: 100vh; /*Ocupa toda la altura de la ventana*/
+    overflow-y: auto; /*Agrega scroll si el contenido es más grande que la altura*/
+}
+
+/*logo*/
+.marca{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0;
+    margin-bottom: 1rem;
+}
+
+.marca-icono{
+    width: 3rem;
+    height: 3rem;
+    display: grid;
+    place-items: center; /*Centra el icono dentro del contenedor*/
+    background-color: var(--acento);
+    color: var(--fondo);
+    border-radius: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.marca-texto{
+    display:flex;
+    flex-direction: column;
+}
+
+.marca-texto strong{
+    font-size: 18px;
+}
+
+.marcha-texto span{
+    font-size: 14px;
+    color: var(--texto-suave);
+}
+
+/*Titulos de la sección */
+.menu-titulo{
+    font-size: 14px; 
+    font-weight: bold;
+    color: var(--texto-suave);
+    padding: 0.2rem; 
+    margin: 1rem 0 0.5rem 0;
+}
+
+/*Enlaces del menú*/
+.menu-item{
+    display: flex; 
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    color: var(--texto-suave);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.3s, color 0.3s; /*Transición suave para hover*/
+}
+
+.menu-item i{
+    font-size: 16px;
+}
+
+.menu-item:hover{
+    background-color: var(--activo);
+    color: var(--texto);
+}
+
+/*==== TOPBAR ====*/
+.principal{
+    flex-grow: 1; /*Ocupa todo el espacio disponible*/
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /*Asegura que ocupe toda la altura de la ventana*/
+}
+
+.topbar{
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 2.5rem; 
+    border-bottom: 1px solid var(--borde);
+}
+
+.topbar-izquierda{
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.btn-menu{
+    background: none; 
+    border: none; 
+    color: var(--texto);
+    font-size: 28px;
+    cursor: pointer;
+    display: none; /*Oculto por defecto, se mostrará en pantallas pequeñas*/
+    /*display: grid; 
+    place-items: center;*/
+}
+
+.topbar-usuario{
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.usuario-nombre{
+    font-size: 18px; 
+    font-weight: 600; 
+}
+
+.usuario-avatar{
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    background-color: var(--avatar-fondo);
+    color: #60a5fa;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 18px;
+}

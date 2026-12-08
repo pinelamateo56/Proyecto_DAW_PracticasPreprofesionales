@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar entidad</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/estilosGlobales.css">
+    <link rel="stylesheet" href="css/estilosPracticas.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <!--Menu lateral + logo-->
+        <div class="marca">
+            <div class="marca-icono"><i class="bi bi-mortarboard"></i></div>
+            <div class="marca-texto">
+                <strong>Practicas</strong>
+                <span>Gestión institucional</span>
+            </div>
+        </div>
+
+        <nav class="menu">
+            <p class="menu-titulo">General</p>
+            <a href="index.html" class="menu-item"><i class="bi bi-grid"></i>Panel general</a>
+
+            <p class="menu-titulo">Convenios</p>
+            <a href="convenios.html" class="menu-item"><i class="bi bi-file-earmark-text"></i>Convenios</a>
+            <a href="entidadesReceptoras.html" class="menu-item activo"><i class="bi bi-building"></i>Entidades
+                receptoras</a>
+            <a href="TutoresEmpresariales.html" class="menu-item"><i class="bi bi-person-check"></i>Tutores
+                empresariales</a>
+            <a href="carreras.html" class="menu-item"><i class="bi bi-mortarboard"></i>Carreras</a>
+            <a href="documentos.html" class="menu-item"><i class="bi bi-paperclip"></i>Documentos</a>
+
+            <p class="menu-titulo">Estudiantes</p>
+            <a href="estudiantes.html" class="menu-item"><i class="bi bi-people"></i>Estudiantes</a>
+            <a href="seguimiento_horas.html" class="menu-item"><i class="bi bi-clock"></i>Seguimiento de horas</a>
+
+            <p class="menu-titulo">Institucional</p>
+            <a href="#" class="menu-item"><i class="bi bi-bar-chart"></i>Reportes y validación</a>
+        </nav>
+    </aside>
+
+    <div class="principal">
+        <header class="topbar">
+            <!--Donde estoy, titulo, usuario-->
+            <div class="topbar-izquierda">
+                <button class="btn-menu" type="button" aria-label="Abrir menú">
+                    <i class="bi bi-list"></i>
+                </button>
+                <span class="topbar-titulo">Entidades receptoras / Registro</span>
+            </div>
+
+            <div class="topbar-usuario">
+                <span class="usuario-nombre">Coordinación académica</span>
+                <div class="usuario-avatar">CA</div>
+            </div>
+        </header>
+
+        <main class="contenido">
+
+            <a href="entidadesReceptoras.html" class="volver-listado"><i class="bi bi-chevron-left"></i>Volver al listado</a>
+
+            <div class="registros">
+                <div class="titulo-subtitulo">
+                    <h1>Registrar entidad</h1>
+                    <p class="subtitulo">Completa los datos del nuevo registro.</p>
+                </div>
+            </div>
+
+            <div class="contenedor-formulario">
+                <!--FORMULARIO DE LA ENTIDAD-->
+                <p class="obligatorio">* Campo obligatorio</p>
+                <h4>Datos de la entidad</h4>
+
+                <form action="" class="formulario" id="formEntidad" novalidate>
+                    <div class="fila tres-columnas">
+                        <div class="campo">
+                            <label for="razonSocial">Razón social *</label>
+                            <input type="text" name="razonSocial" id="razonSocial">
+                            <span class="error" id="error-razonSocial"></span>
+                        </div>
+                        <div class="campo">
+                            <label for="ruc">RUC *</label>
+                            <input type="text" name="ruc" id="ruc" inputmode="numeric">
+                            <span class="error" id="error-ruc"></span>
+                        </div>
+                        <div class="campo">
+                            <label for="sector">Sector *</label>
+                            <select class="select-estudiante" name="sector" id="sector">
+                                <option value="">Seleccione...</option>
+                                <option value="publico">Público</option>
+                                <option value="privado">Privado</option>
+                                <option value="mixto">Mixto</option>
+                                <option value="ong">ONG / Sin fines de lucro</option>
+                            </select>
+                            <span class="error" id="error-sector"></span>
+                        </div>
+                    </div>
+
+                    <div class="fila tres-columnas">
+                        <div class="campo">
+                            <label for="ciudad">Ciudad *</label>
+                            <input type="text" name="ciudad" id="ciudad">
+                            <span class="error" id="error-ciudad"></span>
+                        </div>
+                    </div>
+
+                    <h4 class="seccion">Contacto institucional</h4>
+
+                    <div class="fila tres-columnas">
+                        <div class="campo">
+                            <label for="contacto">Persona de contacto *</label>
+                            <input type="text" name="contacto" id="contacto">
+                            <span class="error" id="error-contacto"></span>
+                        </div>
+                        <div class="campo">
+                            <label for="correo">Correo electrónico *</label>
+                            <input type="email" name="correo" id="correo">
+                            <span class="error" id="error-correo"></span>
+                        </div>
+                        <div class="campo">
+                            <label for="estado">Estado *</label>
+                            <select class="select-estudiante" name="estado" id="estado">
+                                <option value="">Seleccione...</option>
+                                <option value="activa">Activa</option>
+                                <option value="inactiva">Inactiva</option>
+                            </select>
+                            <span class="error" id="error-estado"></span>
+                        </div>
+                    </div>
+                </form>
+
+                <div class="botones">
+                    <button type="submit" class="btn btn-guardar" form="formEntidad">Guardar</button>
+                    <button type="button" class="btn btn-cancelar" onclick="location.href='entidadesReceptoras.html'">Cancelar</button>
+                </div>
+
+                <div class="mensaje-exito" id="mensaje-exito">
+                    <!--Mensaje que se mostrará cuando todo esté correcto-->
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="js/validaciones-comunes.js"></script>
+    <script src="js/validaciones-entidades.js"></script>
+</body>
+
+</html>

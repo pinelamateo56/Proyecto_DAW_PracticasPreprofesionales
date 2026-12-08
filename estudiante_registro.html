@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+ <html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Estudiantes</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="css/estilosGlobales.css">
+        <link rel="stylesheet" href="css/estilosPracticas.css">
+    </head>
+ <body>
+
+    <aside class="sidebar">
+        <!---Menu lateral + logo-->
+
+        <div class="marca">
+            <div class="marca-icono"><i class="bi bi-mortarboard"></i></div>
+            <div class="marca-texto">
+                <strong>Practicas</strong>
+                <span>Gestión institucional</span>
+            </div>
+        </div>
+    
+        <nav class="menu">
+
+            <p class="menu-titulo">General</p>
+            <a href="index.html" class="menu-item"><i class="bi bi-grid"></i>Panel general</a>
+
+            <p class="menu-titulo">Convenios</p>
+            <a href="convenios.html" class="menu-item"><i class="bi bi-file-earmark-text"></i>Convenios</a>
+            <a href="entidadesReceptoras.html" class="menu-item"><i class="bi bi-building"></i>Entidades receptoras</a>
+            <a href="TutoresEmpresariales.html" class="menu-item"><i class="bi bi-person-check"></i>Tutores empresariales</a>
+            <a href="carreras.html" class="menu-item"><i class="bi bi-mortarboard"></i>Carreras</a>
+            <a href="documentos.html" class="menu-item"><i class="bi bi-paperclip"></i>Documentos</a>
+
+
+            <p class="menu-titulo">Estudiantes</p>
+            <a href="estudiantes.html" class="menu-item"><i class="bi bi-people"></i>Estudiantes</a>
+            <a href="seguimiento_horas.html" class="menu-item"><i class="bi bi-clock"></i>Seguimiento de horas</a>
+
+            <p class="menu-titulo">Intitucional</p>
+            <a href="#" class="menu-item"><i class="bi bi-bar-chart"></i>Reportes y validación</a>
+        </nav>
+    </aside>
+
+
+    <div class="principal">
+        <header class="topbar">
+            <!--Donde estoy, titulo, usuario-->
+            <div class="topbar-izquierda">
+                <button class="btn-menu" type="button" aria-label="Abrir menú">
+                    <i class="bi bi-list"></i></button>
+                </button>
+                <span class="topbar-titulo">Carreras</span>
+            </div>
+
+            <div class="topbar-usuario">
+                <span class="usuario-nombre">Coordinanción académica</span>
+                <div class="usuario-avatar">CA</div>
+           </div>
+        </header>
+
+        <main class="contenido">
+
+            <a href="estudiantes.html" class="volver-listado"><i class="bi bi-chevron-left"></i>Volver al listado</a>
+
+            <div class="registros">
+                <div class="titulo-subtitulo">
+                    <h1>Realizar asignación</h1>
+                    <p class="subtitulo">Los datos actuales ya están cargados</p>
+                </div>
+            </div>
+
+            <div class="contenedor-formulario">
+                <!--FORMULARIO DE LOS DATOS DE LA CARRERA-->
+                <p class="obligatorio">* campo obligatorio</p>
+                <h3>Datos de la carrera</h3>
+
+                <form action="" class="formulario" id="formEstudiante" novalidate>
+                    <div class="fila">
+                        <div class="campo">
+                            <label for="estudiante">Estudiante</label>
+                            <input type="text" name="estudiante" id="estudiante" value="Andrea Salazar" readonly>
+                            <span class="error" id="error-estudiante"></span>
+                        </div>
+                        <div class="campo">
+                            <label for="carrera">Carrera</label>
+                            <input type="text" name="carrera" id="carrera" value="Software" readonly>
+                            <span class="error" id="error-carrera"></span>
+                        </div>
+                    </div>
+
+                    <h3>Asignación de practicas</h3>
+
+                    <div class="fila">
+                        <div class="campo">
+                            <label for="entidad">Entidad receptora</label>
+                            <select class="select-estudiante" name="entidad" id="entidad">
+                                <option value="">Seleccione...</option>
+                                <option value="clinica-santa-elena">Clínica Santa Elena</option>
+                                <option value="municipio-guayaquil">Municipio de Guayaquil</option>
+                                <option value="servicios-andinos">Servicios Andinos S.A</option>
+                                <option value="claro">Claro</option>
+                            </select>
+                            <span class="error" id="error-entidad"></span>
+                        </div>
+
+                        <div class="campo">
+                            <label for="tutor">Tutor empesarial</label>
+                            <select class="select-estudiante" name="tutor" id="tutor">
+                                <option value="">Seleccione...</option>
+                                <option value="rosa-pita">Rosa Pita</option>
+                                <option value="ivan-zambrano">Iván Zambrano</option>
+                                <option value="ana-ayala">Dra. Ana Ayala</option>
+                                <option value="marco-villon">Marco Villón</option>
+                            </select>
+                            <span class="error" id="error-tutor"></span>
+                        </div>
+
+                        <div class="campo">
+                            <label for="estado">Estado *</label>
+                            <select class="select-estudiante" name="estado" id="estado">
+                                    <option value="">Seleccione...</option>
+                                    <option value="en-curso">En curso</option>
+                                    <option value="completado">Completada</option>
+                                    <option value="sin-asignar">Sin asignar</option>
+                            </select>
+                            <span class="error" id="error-estado"></span>
+                        </div>
+                    </div>
+                </form>
+
+                <div class="botones">
+                    <button type="submit" class="btn btn-guardar" form="formEstudiante">Guardar</button>
+                    <button type="button" class="btn btn-cancelar">Cancelar</button>
+                </div>
+
+                <div class="mensaje-exito" id="mensaje-exito">
+                    <!--Mensaje que se mostrara cuando todo ok-->
+                </div>
+
+            </div>
+        </main>
+    </div>
+ </body>  
+ <script src="js/validaciones-comunes.js"></script>
+ <script src="js/validaciones-estudiantes.js"></script>
+ </html>

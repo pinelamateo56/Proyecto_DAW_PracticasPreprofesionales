@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convenios</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/estilosGlobales.css">
+    <link rel="stylesheet" href="css/estilosPracticas.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <!--Menu lateral + logo-->
+        <div class="marca">
+            <div class="marca-icono"><i class="bi bi-mortarboard"></i></div>
+            <div class="marca-texto">
+                <strong>Practicas</strong>
+                <span>Gestión institucional</span>
+            </div>
+        </div>
+
+        <nav class="menu">
+            <p class="menu-titulo">General</p>
+            <a href="index.html" class="menu-item"><i class="bi bi-grid"></i>Panel general</a>
+
+            <p class="menu-titulo">Convenios</p>
+            <a href="convenios.html" class="menu-item activo"><i class="bi bi-file-earmark-text"></i>Convenios</a>
+            <a href="entidadesReceptoras.html" class="menu-item"><i class="bi bi-building"></i>Entidades receptoras</a>
+            <a href="TutoresEmpresariales.html" class="menu-item"><i class="bi bi-person-check"></i>Tutores empresariales</a>
+            <a href="carreras.html" class="menu-item"><i class="bi bi-mortarboard"></i>Carreras</a>
+            <a href="documentos.html" class="menu-item"><i class="bi bi-paperclip"></i>Documentos</a>
+
+            <p class="menu-titulo">Estudiantes</p>
+            <a href="estudiantes.html" class="menu-item"><i class="bi bi-people"></i>Estudiantes</a>
+            <a href="seguimiento_horas.html" class="menu-item"><i class="bi bi-clock"></i>Seguimiento de horas</a>
+
+            <p class="menu-titulo">Institucional</p>
+            <a href="#" class="menu-item"><i class="bi bi-bar-chart"></i>Reportes y validación</a>
+        </nav>
+    </aside>
+
+    <div class="principal">
+        <header class="topbar">
+            <!--Donde estoy, titulo, usuario-->
+            <div class="topbar-izquierda">
+                <button class="btn-menu" type="button" aria-label="Abrir menú">
+                    <i class="bi bi-list"></i>
+                </button>
+                <span class="topbar-titulo">Convenios</span>
+            </div>
+
+            <div class="topbar-usuario">
+                <span class="usuario-nombre">Coordinación académica</span>
+                <div class="usuario-avatar">CA</div>
+            </div>
+        </header>
+
+        <main class="contenido">
+
+            <div class="registros">
+                <div class="titulo-subtitulo">
+                    <h1>Convenios institucionales</h1>
+                    <p class="subtitulo">Gestión y seguimiento de los convenios con entidades receptoras.</p>
+                </div>
+                <a href="convenios.registro.html"><button type="button" class="btn-registrar"><i class="bi bi-plus"></i>Registrar convenio</button></a>
+            </div>
+
+            <div class="tollbar">
+                <!--Buscador y todos los estados-->
+                <div class="buscador">
+                    <i class="bi bi-search"></i>
+                    <input type="text" id="search" placeholder="Buscar convenio o entidad">
+                </div>
+
+                <select class="filtro" id="status">
+                    <option value="">Todos los estados</option>
+                    <option>Vigente</option>
+                    <option>En revisión</option>
+                    <option>Vencido</option>
+                </select>
+            </div>
+
+            <div class="tarjeta-tabla">
+                <!--Tabla de convenios-->
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Entidad receptora</th>
+                            <th>Fecha de inicio</th>
+                            <th>Fecha de fin</th>
+                            <th>Carreras</th>
+                            <th>Estado</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="nombre">CV-2025-007</td>
+                            <td>Municipio de Naranjito</td>
+                            <td>2025-12-20</td>
+                            <td>2026-12-20</td>
+                            <td>2 carreras</td>
+                            <td><span class="badge activo">Vigente</span></td>
+                            <td class="acciones">
+                                <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="nombre">CV-2026-001</td>
+                            <td>Servicios Andinos S.A.</td>
+                            <td>2026-02-01</td>
+                            <td>2027-02-01</td>
+                            <td>3 carreras</td>
+                            <td><span class="badge activo">Vigente</span></td>
+                            <td class="acciones">
+                                <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="nombre">CV-2026-002</td>
+                            <td>AgroSur S.A.</td>
+                            <td>2026-03-10</td>
+                            <td>2027-03-10</td>
+                            <td>1 carrera</td>
+                            <td><span class="badge activo">Vigente</span></td>
+                            <td class="acciones">
+                                <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="nombre">CV-2026-003</td>
+                            <td>Claro Ecuador</td>
+                            <td>2026-10-02</td>
+                            <td>2027-10-02</td>
+                            <td>2 carreras</td>
+                            <td><span class="badge en-curso">En revisión</span></td>
+                            <td class="acciones">
+                                <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td class="nombre">CV-2024-004</td>
+                            <td>Clínica Santa Elena</td>
+                            <td>2024-06-01</td>
+                            <td>2025-06-01</td>
+                            <td>1 carrera</td>
+                            <td><span class="badge vencido">Vencido</span></td>
+                            <td class="acciones">
+                                <button class="btn-accion" title="Ver"><i class="bi bi-eye"></i></button>
+                                <button class="btn-accion" title="Editar"><i class="bi bi-pencil-square"></i></button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="pie-tabla">
+                <span class="contador" id="count">Mostrando 5 de 5 registros</span>
+                <div class="paginacion">
+                    <button type="button" class="btn-paginacion"><i class="bi bi-chevron-left"></i>Anterior</button>
+                    <button type="button" class="btn-paginacion">Siguiente<i class="bi bi-chevron-right"></i></button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/filtro-tabla.js"></script>
+</body>
+</html>
