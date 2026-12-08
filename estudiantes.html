@@ -36,7 +36,7 @@
 
             <p class="menu-titulo">Estudiantes</p>
             <a href="estudiantes.html" class="menu-item"><i class="bi bi-people"></i>Estudiantes</a>
-            <a href="#" class="menu-item"><i class="bi bi-clock"></i>Seguimiento de horas</a>
+            <a href="seguimiento_horas.html" class="menu-item"><i class="bi bi-clock"></i>Seguimiento de horas</a>
 
             <p class="menu-titulo">Intitucional</p>
             <a href="#" class="menu-item"><i class="bi bi-bar-chart"></i>Reportes y validación</a>
@@ -74,10 +74,10 @@
                 <!--Buscador y todos los estados-->
                 <div class="buscador">
                     <i class="bi bi-search"></i>
-                    <input type="text" placeholder="Buscar estudiante">
+                    <input type="text" id="search" placeholder="Buscar estudiante">
                 </div>
                
-                <select class="filtro" name="estado" id="estado">
+                <select class="filtro" name="estado" id="status">
                         <option value="">Todos los estados</option>
                         <option value="en-curso">En curso</option>
                         <option value="completado">Completada</option>
@@ -160,7 +160,7 @@
 
             <div class="pie-tabla">
                 <!--mostrar cuantos estudiantes hay + botones de anterior y siguiente -->
-                <span class="contador">Mostrando 4 de 4 registros</span>
+                <span class="contador" id="count">Mostrando 4 de 4 registros</span>
                 <div class="paginacion">
                     <button class="btn-paginacion"><i class="bi bi-chevron-left"></i>Anterior</button>
                     <button class="btn-paginacion">Siguiente<i class="bi bi-chevron-right"></i></button>
@@ -169,4 +169,5 @@
         </main>
     </div>
  </body>  
+ <script src="js/filtro-tabla.js"></script>
  </html>

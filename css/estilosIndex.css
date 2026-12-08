@@ -1,9 +1,4 @@
 
-/* ==========================================================
-   estilosIndex.css  ·  Panel general (index.html)
-   Usa las variables de estilosGlobales.css
-   ========================================================== */
- 
 :root {
     --seg-completadas: #86d9a1;
     --seg-en-curso: #7fb0ee;
@@ -11,8 +6,7 @@
     --seg-sin-asignar: #64748b;
 }
  
-/* ===== Resaltar la página actual en el menú =====
-   (si ya agregaste esta regla en estilosGlobales.css, puedes borrar este bloque) */
+/* ===== Resaltar la página actual en el menú =====*/
 .menu-item.activo {
     background-color: var(--activo);
     color: var(--acento);
@@ -35,9 +29,7 @@
     margin-bottom: 2rem;
 }
  
-/* ===== Indicadores principales =====
-   El truco: el contenedor tiene el color del borde y un gap de 1px,
-   así las líneas divisorias se ven aunque las tarjetas bajen de fila. */
+/* ===== Indicadores principales =====*/
 .resumen {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -100,7 +92,6 @@
     height: 100%;
 }
  
-/* El flex-grow equivale al número de prácticas: el ancho es proporcional */
 .segmento.completadas  { flex: 38; background: var(--seg-completadas); }
 .segmento.en-curso     { flex: 74; background: var(--seg-en-curso); }
 .segmento.pendientes   { flex: 21; background: var(--seg-pendientes); }

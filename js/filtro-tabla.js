@@ -7,7 +7,7 @@ const contador = document.getElementById('count');
 
 function filtrar() {
     const texto = buscador.value.trim().toLowerCase();
-    const estado = filtroEstado.value;
+    const estado = arreglo.values.trim;
     let visibles = 0;
 
     filas.forEach((fila) => {

@@ -179,6 +179,7 @@ td{
     font-size: 16px; 
     padding: 1.25rem 1.25rem;
     border-bottom: 1px solid var(--borde);
+    align-items: center;
 }
 
 tbody tr:last-child td{
@@ -531,4 +532,16 @@ select.invalido {
     .fila.tres-columnas {
         grid-template-columns: 1fr;
     }
+}
+
+
+/*==== ESTILOS PARA EL PROGRESO =====*/
+.progreso{
+    display: flex;
+    gap: 0.5rem; 
+    align-items: center;
+}
+
+.progreso progress{
+    accent-color: var(--acento);
 }
