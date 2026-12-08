@@ -16,15 +16,16 @@
 /* ===== Contenido ===== */
 .contenido {
     padding: 2.5rem;
+    max-width: 95%;
 }
  
 .contenido h1 {
-    font-size: 36px;
+    font-size: 28px;
     margin-bottom: 0.5rem;
 }
  
 .subtitulo {
-    font-size: 18px;
+    font-size: 16px;
     color: var(--texto-suave);
     margin-bottom: 2rem;
 }
@@ -44,18 +45,18 @@
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
-    padding: 1.5rem;
+    padding: 1.25rem;
     background: var(--superficie);
 }
  
 .resumen-etiqueta {
-    font-size: 16px;
+    font-size: 14px;
     font-weight: 600;
     color: var(--texto-suave);
 }
  
 .resumen-valor {
-    font-size: 36px;
+    font-size: 28px;
     line-height: 1.1;
 }
  
@@ -75,7 +76,7 @@
 }
  
 .bloque h2 {
-    font-size: 20px;
+    font-size: 18px;
     margin-bottom: 1.25rem;
 }
  
@@ -83,7 +84,7 @@
 .barra-estado {
     display: flex;
     gap: 2px;
-    height: 16px;
+    height: 12px;
     border-radius: 999px;
     overflow: hidden;
 }
@@ -103,7 +104,7 @@
     gap: 0.75rem 1.5rem;
     margin-top: 1rem;
     list-style: none;
-    font-size: 18px;
+    font-size: 14px;
 }
  
 .leyenda li {
@@ -139,12 +140,12 @@
     gap: 1rem;
     padding: 1rem 0;
     border-bottom: 1px solid var(--borde);
-    font-size: 18px;
+    font-size: 16px;
 }
  
 .tiempo {
     flex-shrink: 0;
-    font-size: 16px;
+    font-size: 14px;
     color: var(--texto-suave);
 }
  
@@ -154,7 +155,7 @@
     background: var(--borde);
     color: var(--texto-suave);
     border-radius: 999px;
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 600;
 }
  
