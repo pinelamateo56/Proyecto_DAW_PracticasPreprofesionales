@@ -62,6 +62,7 @@
     justify-content: space-between;
     align-items:start;
     margin-top: 1rem;
+    background-color: red;
 }
 
 .registros a{
@@ -110,6 +111,7 @@
     gap: 0.75rem;
     margin-top: 0.75rem;
 }
+
 .buscador{
     flex: 1; /*Ocupa todo el espacio disponible*/
     max-width: 450px;

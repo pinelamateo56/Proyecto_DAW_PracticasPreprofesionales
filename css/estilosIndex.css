@@ -6,12 +6,6 @@
     --seg-sin-asignar: #64748b;
 }
  
-/* ===== Resaltar la página actual en el menú =====*/
-.menu-item.activo {
-    background-color: var(--activo);
-    color: var(--acento);
-    font-weight: 600;
-}
  
 /* ===== Contenido ===== */
 .contenido {
