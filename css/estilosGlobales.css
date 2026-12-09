@@ -158,3 +158,10 @@ body{
     font-weight: bold;
     font-size: 18px;
 }
+
+/* ===== Resaltar la página actual en el menú =====*/
+.menu-item.activo {
+    background-color: var(--activo);
+    color: var(--acento);
+    font-weight: 600;
+}

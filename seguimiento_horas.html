@@ -5,11 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tutores empresariales</title>
     <!-- Iconos de Bootstrap Icons para el menú, buscador y acciones -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <!-- Hojas de estilo globales, del módulo de prácticas y específicas de tutores -->
-    <link rel="stylesheet" href="css/estilosGlobales.css">
-    <link rel="stylesheet" href="css/estilosPracticas.css">
-</head>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="css/estilosGlobales.css">
+        <link rel="stylesheet" href="css/estilosPracticas.css">
 <body>
     <!-- Barra lateral de navegación institucional del sistema -->
     <aside class="sidebar">
@@ -36,7 +34,7 @@
 
             <p class="menu-titulo">Estudiantes</p>
             <a href="estudiantes.html" class="menu-item"><i class="bi bi-people"></i>Estudiantes</a>
-            <a href="seguimiento_horas.html" class="menu-item"><i class="bi bi-clock"></i>Seguimiento de horas</a>
+            <a href="seguimiento_horas.html" class="menu-item activo"><i class="bi bi-clock"></i>Seguimiento de horas</a>
 
             <p class="menu-titulo">Institucional</p>
             <a href="#" class="menu-item"><i class="bi bi-bar-chart"></i>Reportes y validación</a>
@@ -65,92 +63,25 @@
             <!-- Encabezado de la sección y botón para ir al formulario de registro -->
             <div class="registros">
                 <div class="titulo-subtitulo">
-                    <h1>Tutores empresariales</h1>
-                    <p class="subtitulo">Responsables de supervisar a los estudiantes dentro de cada entidad.</p>
+                    <h1>Seguimiento de horas</h1>
+                    <p class="subtitulo">Avance de las horas de prácticas de cada estudiante.</p>
                 </div>
-                <a href="RegistroTutoresEmpresariales.html">
-                    <button type="button" class="btn-registrar"><i class="bi bi-plus"></i>Registrar tutor</button>
-                </a>
             </div>
 
             <!-- Barra de herramientas: búsqueda por texto y filtro por estado -->
             <div class="tollbar">
+                <!--Buscador y todos los estados-->
                 <div class="buscador">
                     <i class="bi bi-search"></i>
-                    <input type="text" id="buscarTutor" placeholder="Buscar en tutores empresariales">
+                    <input type="text" id="search" placeholder="Buscar estudiante">
                 </div>
-
-                <select class="filtro" name="estado" id="filtroEstado">
-                    <option value="">Todos los estados</option>
-                    <option value="activo">Activo</option>
-                    <option value="inactivo">Inactivo</option>
+               
+                <select class="filtro" name="estado" id="status">
+                        <option value="">Todos los estados</option>
+                        <option value="en-curso">En curso</option>
+                        <option value="completado">Completada</option>
+                        <option value="sin-asignar">Sin asignar</option>
                 </select>
-            </div>
-
-            <!-- Panel oculto por defecto que se muestra al pulsar "Editar" en una fila de la tabla -->
-            <div id="panelEditarTutor" class="panel-edicion" style="display: none;">
-                <h2>Editar tutor empresarial</h2>
-                <p class="subtitulo">Modifique los datos y guarde los cambios.</p>
-
-                <!-- novalidate permite que JavaScript controle y muestre los mensajes de error -->
-                <form id="formEditarTutor" novalidate>
-                    <!-- Guarda el correo original para ubicar el registro exacto en el arreglo -->
-                    <input type="hidden" id="editCorreoOriginal">
-
-                    <!-- Primera fila de campos en cuadrícula de 3 columnas -->
-                    <div class="fila-campos fila-tres">
-                        <div class="campo">
-                            <label for="editNombreTutor">Nombre completo <span>*</span></label>
-                            <input type="text" id="editNombreTutor" name="editNombreTutor">
-                            <small class="error-campo" id="errorEditNombre"></small>
-                        </div>
-
-                        <div class="campo">
-                            <label for="editEntidadReceptora">Entidad receptora <span>*</span></label>
-                            <select id="editEntidadReceptora" name="editEntidadReceptora">
-                                <option value="">Seleccione...</option>
-                                <option value="Servicios Andinos S.A.">Servicios Andinos S.A.</option>
-                                <option value="AgroSur S.A.">AgroSur S.A.</option>
-                                <option value="Tecnología del Pacífico Cía. Ltda.">Tecnología del Pacífico Cía. Ltda.</option>
-                            </select>
-                            <small class="error-campo" id="errorEditEntidad"></small>
-                        </div>
-
-                        <div class="campo">
-                            <label for="editCargoTutor">Cargo <span>*</span></label>
-                            <input type="text" id="editCargoTutor" name="editCargoTutor">
-                            <small class="error-campo" id="errorEditCargo"></small>
-                        </div>
-                    </div>
-
-                    <!-- Segunda fila de campos en cuadrícula de 2 columnas -->
-                    <div class="fila-campos fila-dos">
-                        <div class="campo">
-                            <label for="editCorreoTutor">Correo electrónico <span>*</span></label>
-                            <input type="email" id="editCorreoTutor" name="editCorreoTutor">
-                            <small class="error-campo" id="errorEditCorreo"></small>
-                        </div>
-
-                        <div class="campo">
-                            <label for="editEstadoTutor">Estado <span>*</span></label>
-                            <select id="editEstadoTutor" name="editEstadoTutor">
-                                <option value="">Seleccione...</option>
-                                <option value="activo">Activo</option>
-                                <option value="inactivo">Inactivo</option>
-                            </select>
-                            <small class="error-campo" id="errorEditEstado"></small>
-                        </div>
-                    </div>
-
-                    <!-- Botones para confirmar la edición o cerrarla sin guardar -->
-                    <div class="acciones-form">
-                        <button type="submit" class="btn-primario">Actualizar</button>
-                        <button type="button" id="btnCancelarEdicion" class="btn-cancelar">Cancelar</button>
-                    </div>
-
-                    <!-- Contenedor accesible para mensajes de validación o confirmación en la edición -->
-                    <div id="mensajeEdicion" class="mensaje" role="status" aria-live="polite"></div>
-                </form>
             </div>
 
             <!-- Contenedor de la tabla donde JavaScript inyecta las filas de tutores -->
